@@ -1,0 +1,109 @@
+{
+  "reviewedOn": "2026-11-27",
+  "method": "Direct HTTP checks plus page content retrieval for ambiguous destinations; no browser functional tests",
+  "excluded": [
+    {
+      "path": "/code-challenges/node-guardians",
+      "url": "https://nodeguardians.io/",
+      "finding": "Permanent closure announcement despite HTTP 200"
+    },
+    {
+      "path": "/courses/learnweb3",
+      "url": "https://learnweb3.io/",
+      "finding": "HTTP 503 and service suspended notice"
+    },
+    {
+      "path": "/code-challenges/dappworld",
+      "url": "https://dapp-world.com/",
+      "finding": "DNS resolution failed in direct HTTP and external retrieval"
+    },
+    {
+      "path": "/grants/chainlink",
+      "url": "https://chain.link/community/grants",
+      "finding": "HTTP 404"
+    },
+    {
+      "path": "/courses/-cyfrin-updraft",
+      "url": "https://updraft.cyfrin.io/courses",
+      "finding": "Maintenance notice; direct request also encountered a security checkpoint"
+    },
+    {
+      "path": "/tutorials/zk-snarks-with-circom",
+      "url": "https://docs.circom.io/",
+      "finding": "DNS resolution failed; excluded rather than publishing an unverified destination"
+    },
+    {
+      "path": "/starter-kits/create-eth-app",
+      "url": "https://github.com/WalletConnect/create-eth-app",
+      "finding": "Popular historically (346 outbound clicks in the final export year), but repository is archived; last push April 2024. Not restored as a recommended starter."
+    },
+    {
+      "path": "/courses/solidity-school",
+      "url": "https://github.com/Aniket-Engg/solidity-school",
+      "finding": "215 final-year outbound clicks, but last reported push May 2025. Remains a legacy reference; not selected for a currently active course shortlist."
+    },
+    {
+      "path": "/websites/cookbook",
+      "url": "https://www.cookbook.dev/",
+      "finding": "Nine entrances in the final export quarter, but current DNS resolution failed. Historical demand does not override availability."
+    },
+    {
+      "path": "/earn/codehawks",
+      "url": "https://codehawks.cyfrin.io/",
+      "finding": "HTTP 200 with a maintenance notice. Not added as an available contest platform."
+    }
+  ],
+  "clarified": [
+    {
+      "path": "/earn/dacade",
+      "url": "https://dacade.org/",
+      "finding": "Read-only archive. Explicit notice says no login, submissions, or new feedback. Listing now labels the archive and does not offer current rewards."
+    },
+    {
+      "path": "/podcasts/into-the-bytecode",
+      "oldUrl": "https://bytecode.substack.com/",
+      "url": "https://sinahab.com/",
+      "finding": "Old Substack redirects to unrelated profile. Host's official site contains the interview archive, confirmed through intothebytecode.com."
+    },
+    {
+      "path": "/books/evm-from-scratch",
+      "url": "https://www.evm-from-scratch.app/",
+      "finding": "Content retrieval confirmed educational mini-EVM book despite direct HTML having no title."
+    },
+    {
+      "path": "/movies/banking-on-bitcoin",
+      "url": "https://www.imdb.com/title/tt5033790/",
+      "finding": "Direct HTTP 202 challenge; external retrieval confirmed correct documentary record."
+    },
+    {
+      "path": "/movies/trust-machine-the-story-of-blockchain",
+      "url": "https://www.imdb.com/title/tt7407496/",
+      "finding": "Direct HTTP 202 challenge; external retrieval confirmed correct documentary record."
+    },
+    {
+      "path": "/books/the-cryptopians",
+      "url": "https://laurashin.com/book/",
+      "finding": "247 outbound clicks in the final export year. Restored original resource URL, linking to current official author page rather than an old shortlink."
+    },
+    {
+      "path": "/books/token-economy",
+      "url": "https://www.token.kitchen/token-economy",
+      "finding": "195 outbound clicks in the final export year. Official book site now describes the third edition, published April 2025."
+    },
+    {
+      "path": "/grants/gitcoin",
+      "url": "https://gitcoin.co/",
+      "finding": "Current site is a funding reference library/directory, not presented as an open Gitcoin grant application."
+    },
+    {
+      "path": "/earn/sherlock",
+      "url": "https://audits.sherlock.xyz/contests",
+      "finding": "Official contest listing shows an active competition alongside its completed archive. No particular reward or eligibility is promised."
+    }
+  ],
+  "limits": [
+    "Resource inclusion does not claim every lesson was completed or every application tested.",
+    "Two retained video URLs returned their expected titles through YouTube oEmbed. Channel URLs do not support that oEmbed method; Finematics was separately confirmed through its official explainer archive.",
+    "Funding and bounty listings do not promise active rounds, eligibility, or payment."
+  ]
+}

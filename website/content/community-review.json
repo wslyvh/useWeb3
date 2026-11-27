@@ -1,0 +1,44 @@
+{
+  "results": [
+    {
+      "url": "https://eth.sh/",
+      "title": "ETH.sh | The Ultimate Ethereum Toolkit",
+      "status": 200,
+      "description": "The Ultimate Ethereum Toolkit, The Ultimate Ethereum Toolkit",
+      "checkedAt": "2026-11-27T17:17:59.768Z",
+      "method": "Firecrawl live rendered page scrape and content inspection"
+    },
+    {
+      "url": "https://ethskills.com/",
+      "title": "ETHSKILLS — Ethereum Knowledge for AI Agents",
+      "status": 200,
+      "description": "The missing knowledge between AI agents and production Ethereum.",
+      "checkedAt": "2026-11-27T17:17:59.769Z",
+      "method": "Firecrawl live rendered page scrape and content inspection"
+    },
+    {
+      "url": "https://ethcommunity.store/",
+      "title": "ETH Community Store",
+      "status": 200,
+      "description": "The ETH Community Store offers Ethereum-branded apparel and accessories, with profits supporting public goods in the Ethereum ecosystem. Featuring designs from various creators, the store showcases unique, and limited edition merchandise for the Ethereum community.",
+      "checkedAt": "2026-11-27T17:17:59.769Z",
+      "method": "Firecrawl live rendered page scrape and content inspection"
+    },
+    {
+      "url": "https://ethstars.xyz/",
+      "title": "ETHStars - Ethereum Opportunities",
+      "status": 200,
+      "description": "Find high-impact roles, grants, fellowships, and projects helping build the future of Ethereum.",
+      "checkedAt": "2026-11-27T17:17:59.769Z",
+      "method": "Firecrawl live rendered page scrape and content inspection"
+    },
+    {
+      "url": "https://cryptojobslist.com/",
+      "title": "Cryptocurrency Jobs and Blockchain Jobs (68 new in Nov 2026)",
+      "status": 200,
+      "description": "New Crypto Jobs, Web3 Jobs and Blockchain Jobs on CryptoJobsList — the leading site to find and post jobs. Connect with companies hiring in a few clicks and begin your next experience in the industry. Updated daily!",
+      "checkedAt": "2026-11-27T17:17:59.770Z",
+      "method": "Firecrawl live rendered page scrape and content inspection"
+    }
+  ]
+}

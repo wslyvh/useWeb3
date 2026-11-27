@@ -1,0 +1,200 @@
+{
+  "checkedAt": "2026-11-27T17:42:29.853Z",
+  "base": "https://useweb3-restored.cloudflare-12d.workers.dev",
+  "canonicalOrigin": "https://www.useweb3.xyz",
+  "noindex": true,
+  "checks": [
+    {
+      "path": "/",
+      "status": 200
+    },
+    {
+      "path": "/about",
+      "status": 200
+    },
+    {
+      "path": "/privacy",
+      "status": 200
+    },
+    {
+      "path": "/contribute",
+      "status": 200
+    },
+    {
+      "path": "/blog",
+      "status": 200
+    },
+    {
+      "path": "/courses",
+      "status": 200
+    },
+    {
+      "path": "/code-challenges",
+      "status": 200
+    },
+    {
+      "path": "/starter-kits",
+      "status": 200
+    },
+    {
+      "path": "/websites",
+      "status": 200
+    },
+    {
+      "path": "/books",
+      "status": 200
+    },
+    {
+      "path": "/podcasts",
+      "status": 200
+    },
+    {
+      "path": "/guides",
+      "status": 200
+    },
+    {
+      "path": "/courses/alchemy-university",
+      "status": 200
+    },
+    {
+      "path": "/code-challenges/cryptozombies",
+      "status": 200
+    },
+    {
+      "path": "/code-challenges/speedrun-ethereum",
+      "status": 200
+    },
+    {
+      "path": "/code-challenges/the-ethernaut",
+      "status": 200
+    },
+    {
+      "path": "/starter-kits/scaffold-eth",
+      "status": 200
+    },
+    {
+      "path": "/starter-kits/solidity-template",
+      "status": 200
+    },
+    {
+      "path": "/starter-kits/noir-starter",
+      "status": 200
+    },
+    {
+      "path": "/websites/ethereum-org-developer-portal",
+      "status": 200
+    },
+    {
+      "path": "/websites/solidity-by-example",
+      "status": 200
+    },
+    {
+      "path": "/websites/evm-codes",
+      "status": 200
+    },
+    {
+      "path": "/books/mastering-ethereum",
+      "status": 200
+    },
+    {
+      "path": "/books/foundry-book",
+      "status": 200
+    },
+    {
+      "path": "/books/evm-from-scratch",
+      "status": 200
+    },
+    {
+      "path": "/podcasts/zero-knowledge",
+      "status": 200
+    },
+    {
+      "path": "/podcasts/epicenter",
+      "status": 200
+    },
+    {
+      "path": "/podcasts/into-the-bytecode",
+      "status": 200
+    },
+    {
+      "path": "/books/ethereum-the-infinite-garden",
+      "status": 200
+    },
+    {
+      "path": "/books/banking-on-bitcoin",
+      "status": 200
+    },
+    {
+      "path": "/books/trust-machine-the-story-of-blockchain",
+      "status": 200
+    },
+    {
+      "path": "/courses/cryptohack",
+      "status": 200
+    },
+    {
+      "path": "/courses/zkhack-whiteboard",
+      "status": 200
+    },
+    {
+      "path": "/code-challenges/damn-vulnerable-defi",
+      "status": 200
+    },
+    {
+      "path": "/books/the-cryptopians",
+      "status": 200
+    },
+    {
+      "path": "/books/token-economy",
+      "status": 200
+    },
+    {
+      "path": "/websites/awesome-solidity",
+      "status": 200
+    },
+    {
+      "path": "/websites/defi-developer-roadmap",
+      "status": 200
+    },
+    {
+      "path": "/websites/eth-sh",
+      "status": 200
+    },
+    {
+      "path": "/websites/ethskills",
+      "status": 200
+    },
+    {
+      "path": "/guides/crypto-glossary",
+      "status": 200
+    },
+    {
+      "path": "/guides/what-is-web3",
+      "status": 200
+    },
+    {
+      "path": "/guides/clean-contracts",
+      "status": 200
+    },
+    {
+      "path": "/guides/beginners-guide-to-web3",
+      "status": 200
+    },
+    {
+      "path": "/guides/best-resources-to-learn-solidity",
+      "status": 200
+    },
+    {
+      "path": "/blog/wallet-checklist-for-learning",
+      "status": 200
+    },
+    {
+      "path": "/blog/first-ethereum-project",
+      "status": 200
+    },
+    {
+      "path": "/blog/choose-a-web3-course",
+      "status": 200
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "checkedAt": "2026-11-27T20:17:53.374Z",
+  "base": "https://www.useweb3.xyz",
+  "scriptUrl": "https://stats.westech.studio/script.js",
+  "websiteId": "87047ff9-e6a6-4091-86ee-4bf7dee8b68d",
+  "scriptHttpStatus": 200,
+  "htmlPages": 48,
+  "privacyUpdated": true,
+  "sitemapStatus": 200,
+  "robotsStatus": 200,
+  "browserExecutionVerified": false,
+  "method": "Public HTTP checks of the shared Next.js Script configuration; no synthetic analytics events sent",
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/about",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/blog",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/blog/choose-a-web3-course",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/blog/first-ethereum-project",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/blog/wallet-checklist-for-learning",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/books",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/books/banking-on-bitcoin",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/books/ethereum-the-infinite-garden",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/books/evm-from-scratch",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/books/foundry-book",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/books/mastering-ethereum",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/books/the-cryptopians",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/books/token-economy",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/books/trust-machine-the-story-of-blockchain",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/code-challenges",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/code-challenges/cryptozombies",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/code-challenges/damn-vulnerable-defi",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/code-challenges/speedrun-ethereum",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/code-challenges/the-ethernaut",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/contribute",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/courses",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/courses/alchemy-university",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/courses/cryptohack",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/courses/zkhack-whiteboard",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/guides",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/guides/beginners-guide-to-web3",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/guides/best-resources-to-learn-solidity",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/guides/clean-contracts",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/guides/crypto-glossary",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/guides/what-is-web3",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/podcasts",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/podcasts/epicenter",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/podcasts/into-the-bytecode",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/podcasts/zero-knowledge",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/privacy",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/starter-kits",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/starter-kits/noir-starter",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/starter-kits/scaffold-eth",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/starter-kits/solidity-template",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/websites",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/websites/awesome-solidity",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/websites/defi-developer-roadmap",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/websites/eth-sh",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/websites/ethereum-org-developer-portal",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/websites/ethskills",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/websites/evm-codes",
+      "status": 200,
+      "umamiConfigured": true
+    },
+    {
+      "path": "/websites/solidity-by-example",
+      "status": 200,
+      "umamiConfigured": true
+    }
+  ]
+}

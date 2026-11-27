@@ -1,0 +1,1342 @@
+{
+  "source": "Plausible useweb3_xyz_20260918 export",
+  "windows": {
+    "last90": {
+      "start": "2026-06-21",
+      "end": "2026-09-18"
+    },
+    "last365": {
+      "start": "2025-09-19",
+      "end": "2026-09-18"
+    },
+    "lifetime": {
+      "start": "2021-08-25",
+      "end": "2026-09-18"
+    }
+  },
+  "selectionRule": "Available curated resources ranked by final-year outbound clicks, then final-year pageviews; historical popularity never overrides closure or maintenance review.",
+  "caveats": [
+    "These are archived all-source pageviews, entrances, and outbound clicks, not current traffic or GSC organic clicks.",
+    "Outbound events and custom_props are duplicate views of the same signal; only Outbound Link: Click events are counted.",
+    "A resource's original URL and current destination are combined where an original Markdown record is available. URL paths and case-sensitive shortlink IDs are preserved.",
+    "Resources absent from the historical export have zero recorded popularity, which does not imply low quality."
+  ],
+  "resources": {
+    "/courses/alchemy-university": {
+      "last90": {
+        "pageviews": 0,
+        "entrances": 0,
+        "outboundClicks": 1
+      },
+      "last365": {
+        "pageviews": 18,
+        "entrances": 16,
+        "outboundClicks": 7
+      },
+      "lifetime": {
+        "pageviews": 41,
+        "entrances": 28,
+        "outboundClicks": 76
+      }
+    },
+    "/code-challenges/cryptozombies": {
+      "last90": {
+        "pageviews": 30,
+        "entrances": 13,
+        "outboundClicks": 38
+      },
+      "last365": {
+        "pageviews": 126,
+        "entrances": 53,
+        "outboundClicks": 215
+      },
+      "lifetime": {
+        "pageviews": 2054,
+        "entrances": 330,
+        "outboundClicks": 5788
+      }
+    },
+    "/code-challenges/speedrun-ethereum": {
+      "last90": {
+        "pageviews": 6,
+        "entrances": 4,
+        "outboundClicks": 13
+      },
+      "last365": {
+        "pageviews": 66,
+        "entrances": 44,
+        "outboundClicks": 119
+      },
+      "lifetime": {
+        "pageviews": 339,
+        "entrances": 187,
+        "outboundClicks": 1271
+      }
+    },
+    "/code-challenges/the-ethernaut": {
+      "last90": {
+        "pageviews": 0,
+        "entrances": 0,
+        "outboundClicks": 2
+      },
+      "last365": {
+        "pageviews": 27,
+        "entrances": 24,
+        "outboundClicks": 20
+      },
+      "lifetime": {
+        "pageviews": 682,
+        "entrances": 187,
+        "outboundClicks": 1541
+      }
+    },
+    "/starter-kits/scaffold-eth": {
+      "last90": {
+        "pageviews": 5,
+        "entrances": 2,
+        "outboundClicks": 6
+      },
+      "last365": {
+        "pageviews": 23,
+        "entrances": 19,
+        "outboundClicks": 27
+      },
+      "lifetime": {
+        "pageviews": 214,
+        "entrances": 45,
+        "outboundClicks": 381
+      }
+    },
+    "/starter-kits/solidity-template": {
+      "last90": {
+        "pageviews": 0,
+        "entrances": 0,
+        "outboundClicks": 0
+      },
+      "last365": {
+        "pageviews": 2,
+        "entrances": 2,
+        "outboundClicks": 0
+      },
+      "lifetime": {
+        "pageviews": 41,
+        "entrances": 6,
+        "outboundClicks": 254
+      }
+    },
+    "/starter-kits/noir-starter": {
+      "last90": {
+        "pageviews": 0,
+        "entrances": 0,
+        "outboundClicks": 2
+      },
+      "last365": {
+        "pageviews": 3,
+        "entrances": 3,
+        "outboundClicks": 2
+      },
+      "lifetime": {
+        "pageviews": 27,
+        "entrances": 14,
+        "outboundClicks": 44
+      }
+    },
+    "/websites/ethereum-org-developer-portal": {
+      "last90": {
+        "pageviews": 0,
+        "entrances": 0,
+        "outboundClicks": 0
+      },
+      "last365": {
+        "pageviews": 14,
+        "entrances": 13,
+        "outboundClicks": 2
+      },
+      "lifetime": {
+        "pageviews": 210,
+        "entrances": 47,
+        "outboundClicks": 733
+      }
+    },
+    "/websites/solidity-by-example": {
+      "last90": {
+        "pageviews": 0,
+        "entrances": 0,
+        "outboundClicks": 1
+      },
+      "last365": {
+        "pageviews": 7,
+        "entrances": 7,
+        "outboundClicks": 16
+      },
+      "lifetime": {
+        "pageviews": 493,
+        "entrances": 91,
+        "outboundClicks": 1897
+      }
+    },
+    "/websites/evm-codes": {
+      "last90": {
+        "pageviews": 0,
+        "entrances": 0,
+        "outboundClicks": 0
+      },
+      "last365": {
+        "pageviews": 4,
+        "entrances": 4,
+        "outboundClicks": 0
+      },
+      "lifetime": {
+        "pageviews": 108,
+        "entrances": 10,
+        "outboundClicks": 325
+      }
+    },
+    "/books/mastering-ethereum": {
+      "last90": {
+        "pageviews": 26,
+        "entrances": 7,
+        "outboundClicks": 66
+      },
+      "last365": {
+        "pageviews": 350,
+        "entrances": 73,
+        "outboundClicks": 696
+      },
+      "lifetime": {
+        "pageviews": 6830,
+        "entrances": 1177,
+        "outboundClicks": 13703
+      }
+    },
+    "/books/foundry-book": {
+      "last90": {
+        "pageviews": 1,
+        "entrances": 1,
+        "outboundClicks": 2
+      },
+      "last365": {
+        "pageviews": 11,
+        "entrances": 8,
+        "outboundClicks": 7
+      },
+      "lifetime": {
+        "pageviews": 189,
+        "entrances": 53,
+        "outboundClicks": 250
+      }
+    },
+    "/books/evm-from-scratch": {
+      "last90": {
+        "pageviews": 6,
+        "entrances": 6,
+        "outboundClicks": 3
+      },
+      "last365": {
+        "pageviews": 52,
+        "entrances": 43,
+        "outboundClicks": 39
+      },
+      "lifetime": {
+        "pageviews": 254,
+        "entrances": 175,
+        "outboundClicks": 67
+      }
+    },
+    "/podcasts/zero-knowledge": {
+      "last90": {
+        "pageviews": 0,
+        "entrances": 0,
+        "outboundClicks": 0
+      },
+      "last365": {
+        "pageviews": 3,
+        "entrances": 3,
+        "outboundClicks": 1
+      },
+      "lifetime": {
+        "pageviews": 95,
+        "entrances": 16,
+        "outboundClicks": 248
+      }
+    },
+    "/podcasts/epicenter": {
+      "last90": {
+        "pageviews": 0,
+        "entrances": 0,
+        "outboundClicks": 0
+      },
+      "last365": {
+        "pageviews": 2,
+        "entrances": 2,
+        "outboundClicks": 3
+      },
+      "lifetime": {
+        "pageviews": 69,
+        "entrances": 9,
+        "outboundClicks": 176
+      }
+    },
+    "/podcasts/into-the-bytecode": {
+      "last90": {
+        "pageviews": 0,
+        "entrances": 0,
+        "outboundClicks": 0
+      },
+      "last365": {
+        "pageviews": 9,
+        "entrances": 8,
+        "outboundClicks": 2
+      },
+      "lifetime": {
+        "pageviews": 69,
+        "entrances": 19,
+        "outboundClicks": 115
+      }
+    },
+    "/books/ethereum-the-infinite-garden": {
+      "last90": {
+        "pageviews": 0,
+        "entrances": 0,
+        "outboundClicks": 1
+      },
+      "last365": {
+        "pageviews": 4,
+        "entrances": 3,
+        "outboundClicks": 2
+      },
+      "lifetime": {
+        "pageviews": 143,
+        "entrances": 9,
+        "outboundClicks": 23
+      }
+    },
+    "/books/banking-on-bitcoin": {
+      "last90": {
+        "pageviews": 0,
+        "entrances": 0,
+        "outboundClicks": 0
+      },
+      "last365": {
+        "pageviews": 1,
+        "entrances": 0,
+        "outboundClicks": 9
+      },
+      "lifetime": {
+        "pageviews": 99,
+        "entrances": 10,
+        "outboundClicks": 456
+      }
+    },
+    "/books/trust-machine-the-story-of-blockchain": {
+      "last90": {
+        "pageviews": 0,
+        "entrances": 0,
+        "outboundClicks": 0
+      },
+      "last365": {
+        "pageviews": 8,
+        "entrances": 6,
+        "outboundClicks": 5
+      },
+      "lifetime": {
+        "pageviews": 91,
+        "entrances": 14,
+        "outboundClicks": 483
+      }
+    },
+    "/courses/cryptohack": {
+      "last90": {
+        "pageviews": 0,
+        "entrances": 0,
+        "outboundClicks": 0
+      },
+      "last365": {
+        "pageviews": 0,
+        "entrances": 0,
+        "outboundClicks": 5
+      },
+      "lifetime": {
+        "pageviews": 126,
+        "entrances": 8,
+        "outboundClicks": 590
+      }
+    },
+    "/courses/zkhack-whiteboard": {
+      "last90": {
+        "pageviews": 6,
+        "entrances": 6,
+        "outboundClicks": 8
+      },
+      "last365": {
+        "pageviews": 36,
+        "entrances": 23,
+        "outboundClicks": 70
+      },
+      "lifetime": {
+        "pageviews": 437,
+        "entrances": 119,
+        "outboundClicks": 1332
+      }
+    },
+    "/code-challenges/damn-vulnerable-defi": {
+      "last90": {
+        "pageviews": 0,
+        "entrances": 0,
+        "outboundClicks": 2
+      },
+      "last365": {
+        "pageviews": 22,
+        "entrances": 19,
+        "outboundClicks": 14
+      },
+      "lifetime": {
+        "pageviews": 877,
+        "entrances": 157,
+        "outboundClicks": 2838
+      }
+    },
+    "/books/the-cryptopians": {
+      "last90": {
+        "pageviews": 7,
+        "entrances": 1,
+        "outboundClicks": 16
+      },
+      "last365": {
+        "pageviews": 81,
+        "entrances": 13,
+        "outboundClicks": 247
+      },
+      "lifetime": {
+        "pageviews": 1340,
+        "entrances": 159,
+        "outboundClicks": 3852
+      }
+    },
+    "/books/token-economy": {
+      "last90": {
+        "pageviews": 7,
+        "entrances": 2,
+        "outboundClicks": 13
+      },
+      "last365": {
+        "pageviews": 105,
+        "entrances": 39,
+        "outboundClicks": 195
+      },
+      "lifetime": {
+        "pageviews": 2255,
+        "entrances": 427,
+        "outboundClicks": 4949
+      }
+    },
+    "/websites/awesome-solidity": {
+      "last90": {
+        "pageviews": 3,
+        "entrances": 3,
+        "outboundClicks": 1
+      },
+      "last365": {
+        "pageviews": 24,
+        "entrances": 24,
+        "outboundClicks": 7
+      },
+      "lifetime": {
+        "pageviews": 1088,
+        "entrances": 184,
+        "outboundClicks": 1948
+      }
+    },
+    "/websites/defi-developer-roadmap": {
+      "last90": {
+        "pageviews": 3,
+        "entrances": 2,
+        "outboundClicks": 7
+      },
+      "last365": {
+        "pageviews": 44,
+        "entrances": 15,
+        "outboundClicks": 113
+      },
+      "lifetime": {
+        "pageviews": 1081,
+        "entrances": 282,
+        "outboundClicks": 3618
+      }
+    },
+    "/websites/eth-sh": {
+      "last90": {
+        "pageviews": 0,
+        "entrances": 0,
+        "outboundClicks": 0
+      },
+      "last365": {
+        "pageviews": 0,
+        "entrances": 0,
+        "outboundClicks": 0
+      },
+      "lifetime": {
+        "pageviews": 0,
+        "entrances": 0,
+        "outboundClicks": 0
+      }
+    },
+    "/websites/ethskills": {
+      "last90": {
+        "pageviews": 0,
+        "entrances": 0,
+        "outboundClicks": 0
+      },
+      "last365": {
+        "pageviews": 0,
+        "entrances": 0,
+        "outboundClicks": 0
+      },
+      "lifetime": {
+        "pageviews": 0,
+        "entrances": 0,
+        "outboundClicks": 0
+      }
+    }
+  },
+  "guides": {
+    "/guides/what-is-web3": {
+      "last90": {
+        "pageviews": 2,
+        "entrances": 1
+      },
+      "last365": {
+        "pageviews": 31,
+        "entrances": 23
+      },
+      "lifetime": {
+        "pageviews": 4793,
+        "entrances": 1032
+      }
+    },
+    "/guides/crypto-glossary": {
+      "last90": {
+        "pageviews": 8,
+        "entrances": 1
+      },
+      "last365": {
+        "pageviews": 189,
+        "entrances": 135
+      },
+      "lifetime": {
+        "pageviews": 544,
+        "entrances": 219
+      }
+    },
+    "/guides/best-resources-to-learn-solidity": {
+      "last90": {
+        "pageviews": 24,
+        "entrances": 10
+      },
+      "last365": {
+        "pageviews": 337,
+        "entrances": 176
+      },
+      "lifetime": {
+        "pageviews": 9368,
+        "entrances": 4072
+      }
+    },
+    "/guides/beginners-guide-to-web3": {
+      "last90": {
+        "pageviews": 21,
+        "entrances": 10
+      },
+      "last365": {
+        "pageviews": 133,
+        "entrances": 83
+      },
+      "lifetime": {
+        "pageviews": 8232,
+        "entrances": 1987
+      }
+    },
+    "/guides/clean-contracts": {
+      "last90": {
+        "pageviews": 0,
+        "entrances": 0
+      },
+      "last365": {
+        "pageviews": 49,
+        "entrances": 44
+      },
+      "lifetime": {
+        "pageviews": 3781,
+        "entrances": 2929
+      }
+    }
+  },
+  "categoryPageviews": {
+    "last90": [
+      {
+        "path": "/earn",
+        "pageviews": 206
+      },
+      {
+        "path": "/grants",
+        "pageviews": 89
+      },
+      {
+        "path": "/courses",
+        "pageviews": 65
+      },
+      {
+        "path": "/starter-kits",
+        "pageviews": 54
+      },
+      {
+        "path": "/code-challenges",
+        "pageviews": 48
+      },
+      {
+        "path": "/tutorials",
+        "pageviews": 46
+      },
+      {
+        "path": "/books",
+        "pageviews": 46
+      },
+      {
+        "path": "/videos",
+        "pageviews": 39
+      },
+      {
+        "path": "/websites",
+        "pageviews": 35
+      },
+      {
+        "path": "/movies",
+        "pageviews": 33
+      },
+      {
+        "path": "/guides",
+        "pageviews": 22
+      },
+      {
+        "path": "/podcasts",
+        "pageviews": 13
+      }
+    ],
+    "last365": [
+      {
+        "path": "/courses",
+        "pageviews": 967
+      },
+      {
+        "path": "/earn",
+        "pageviews": 893
+      },
+      {
+        "path": "/grants",
+        "pageviews": 646
+      },
+      {
+        "path": "/books",
+        "pageviews": 547
+      },
+      {
+        "path": "/tutorials",
+        "pageviews": 413
+      },
+      {
+        "path": "/code-challenges",
+        "pageviews": 405
+      },
+      {
+        "path": "/movies",
+        "pageviews": 303
+      },
+      {
+        "path": "/starter-kits",
+        "pageviews": 283
+      },
+      {
+        "path": "/videos",
+        "pageviews": 283
+      },
+      {
+        "path": "/guides",
+        "pageviews": 282
+      },
+      {
+        "path": "/websites",
+        "pageviews": 210
+      },
+      {
+        "path": "/podcasts",
+        "pageviews": 130
+      }
+    ],
+    "lifetime": [
+      {
+        "path": "/courses",
+        "pageviews": 48766
+      },
+      {
+        "path": "/tutorials",
+        "pageviews": 29461
+      },
+      {
+        "path": "/books",
+        "pageviews": 27566
+      },
+      {
+        "path": "/code-challenges",
+        "pageviews": 23214
+      },
+      {
+        "path": "/starter-kits",
+        "pageviews": 20686
+      },
+      {
+        "path": "/websites",
+        "pageviews": 18621
+      },
+      {
+        "path": "/movies",
+        "pageviews": 15099
+      },
+      {
+        "path": "/videos",
+        "pageviews": 14134
+      },
+      {
+        "path": "/guides",
+        "pageviews": 12797
+      },
+      {
+        "path": "/grants",
+        "pageviews": 12788
+      },
+      {
+        "path": "/podcasts",
+        "pageviews": 9820
+      },
+      {
+        "path": "/earn",
+        "pageviews": 9319
+      }
+    ]
+  },
+  "topHistoricalContentPages": {
+    "last90": [
+      {
+        "path": "/code-challenges/cryptozombies",
+        "pageviews": 30
+      },
+      {
+        "path": "/books/mastering-ethereum",
+        "pageviews": 26
+      },
+      {
+        "path": "/guides/best-resources-to-learn-solidity",
+        "pageviews": 24
+      },
+      {
+        "path": "/guides/beginners-guide-to-web3",
+        "pageviews": 21
+      },
+      {
+        "path": "/earn/dacade",
+        "pageviews": 19
+      },
+      {
+        "path": "/earn/layer3",
+        "pageviews": 15
+      },
+      {
+        "path": "/videos/learn-flashbots-mev",
+        "pageviews": 12
+      },
+      {
+        "path": "/websites/cookbook",
+        "pageviews": 12
+      },
+      {
+        "path": "/courses/-cyfrin-updraft",
+        "pageviews": 11
+      },
+      {
+        "path": "/videos/learn-blockchain-solidity-full-stack-web3-javascript",
+        "pageviews": 10
+      },
+      {
+        "path": "/earn/coinbase",
+        "pageviews": 10
+      },
+      {
+        "path": "/earn/dework",
+        "pageviews": 9
+      },
+      {
+        "path": "/grants/lit-protocol",
+        "pageviews": 9
+      },
+      {
+        "path": "/grants/1inch",
+        "pageviews": 8
+      },
+      {
+        "path": "/guides/crypto-glossary",
+        "pageviews": 8
+      },
+      {
+        "path": "/earn/rabbithole",
+        "pageviews": 8
+      },
+      {
+        "path": "/tutorials/become-a-blockchain-engineer",
+        "pageviews": 7
+      },
+      {
+        "path": "/books/token-economy",
+        "pageviews": 7
+      },
+      {
+        "path": "/books/the-cryptopians",
+        "pageviews": 7
+      },
+      {
+        "path": "/books/zk-proofs-eli5",
+        "pageviews": 7
+      },
+      {
+        "path": "/grants/skale",
+        "pageviews": 7
+      },
+      {
+        "path": "/videos/eth-build",
+        "pageviews": 7
+      },
+      {
+        "path": "/code-challenges/node-guardians",
+        "pageviews": 7
+      },
+      {
+        "path": "/earn/gitcoin",
+        "pageviews": 7
+      },
+      {
+        "path": "/code-challenges/speedrun-ethereum",
+        "pageviews": 6
+      }
+    ],
+    "last365": [
+      {
+        "path": "/books/mastering-ethereum",
+        "pageviews": 350
+      },
+      {
+        "path": "/guides/best-resources-to-learn-solidity",
+        "pageviews": 337
+      },
+      {
+        "path": "/guides/crypto-glossary",
+        "pageviews": 189
+      },
+      {
+        "path": "/videos/learn-blockchain-solidity-full-stack-web3-javascript",
+        "pageviews": 137
+      },
+      {
+        "path": "/guides/beginners-guide-to-web3",
+        "pageviews": 133
+      },
+      {
+        "path": "/code-challenges/cryptozombies",
+        "pageviews": 126
+      },
+      {
+        "path": "/tutorials/how-to-build-a-multi-chain-nft-marketplace",
+        "pageviews": 108
+      },
+      {
+        "path": "/books/token-economy",
+        "pageviews": 105
+      },
+      {
+        "path": "/courses/solidity-school",
+        "pageviews": 93
+      },
+      {
+        "path": "/tutorials/become-a-blockchain-engineer",
+        "pageviews": 84
+      },
+      {
+        "path": "/grants/1inch",
+        "pageviews": 82
+      },
+      {
+        "path": "/books/the-cryptopians",
+        "pageviews": 81
+      },
+      {
+        "path": "/courses/-cyfrin-updraft",
+        "pageviews": 77
+      },
+      {
+        "path": "/earn/layer3",
+        "pageviews": 70
+      },
+      {
+        "path": "/earn/dacade",
+        "pageviews": 70
+      },
+      {
+        "path": "/tutorials/formal-verification-and-symbolic-execution",
+        "pageviews": 68
+      },
+      {
+        "path": "/code-challenges/speedrun-ethereum",
+        "pageviews": 66
+      },
+      {
+        "path": "/code-challenges/node-guardians",
+        "pageviews": 58
+      },
+      {
+        "path": "/starter-kits/create-eth-app",
+        "pageviews": 56
+      },
+      {
+        "path": "/courses/defi-mooc",
+        "pageviews": 55
+      },
+      {
+        "path": "/guides/intro-to-defi",
+        "pageviews": 53
+      },
+      {
+        "path": "/grants/skale",
+        "pageviews": 52
+      },
+      {
+        "path": "/books/evm-from-scratch",
+        "pageviews": 52
+      },
+      {
+        "path": "/videos/eth-build",
+        "pageviews": 49
+      },
+      {
+        "path": "/guides/clean-contracts",
+        "pageviews": 49
+      }
+    ],
+    "lifetime": [
+      {
+        "path": "/guides/best-resources-to-learn-solidity",
+        "pageviews": 9368
+      },
+      {
+        "path": "/guides/beginners-guide-to-web3",
+        "pageviews": 8232
+      },
+      {
+        "path": "/books/mastering-ethereum",
+        "pageviews": 6830
+      },
+      {
+        "path": "/guides/what-is-web3",
+        "pageviews": 4793
+      },
+      {
+        "path": "/guides/clean-contracts",
+        "pageviews": 3781
+      },
+      {
+        "path": "/books/token-economy",
+        "pageviews": 2255
+      },
+      {
+        "path": "/code-challenges/cryptozombies",
+        "pageviews": 2054
+      },
+      {
+        "path": "/courses/-buildspace",
+        "pageviews": 1664
+      },
+      {
+        "path": "/courses/solidity-school",
+        "pageviews": 1487
+      },
+      {
+        "path": "/tutorials/become-a-blockchain-engineer",
+        "pageviews": 1435
+      },
+      {
+        "path": "/books/how-to-defi",
+        "pageviews": 1428
+      },
+      {
+        "path": "/books/the-cryptopians",
+        "pageviews": 1340
+      },
+      {
+        "path": "/tutorials/the-complete-guide-to-full-stack-ethereum-development",
+        "pageviews": 1269
+      },
+      {
+        "path": "/courses/a16z-crypto-startup-school",
+        "pageviews": 1240
+      },
+      {
+        "path": "/websites/awesome-solidity",
+        "pageviews": 1088
+      },
+      {
+        "path": "/websites/defi-developer-roadmap",
+        "pageviews": 1081
+      },
+      {
+        "path": "/starter-kits/create-eth-app",
+        "pageviews": 989
+      },
+      {
+        "path": "/code-challenges/damn-vulnerable-defi",
+        "pageviews": 877
+      },
+      {
+        "path": "/courses/chainshot",
+        "pageviews": 852
+      },
+      {
+        "path": "/videos/learn-blockchain-solidity-full-stack-web3-javascript",
+        "pageviews": 795
+      },
+      {
+        "path": "/videos/learning-solidity",
+        "pageviews": 691
+      },
+      {
+        "path": "/code-challenges/the-ethernaut",
+        "pageviews": 682
+      },
+      {
+        "path": "/code-challenges/vyperfun",
+        "pageviews": 556
+      },
+      {
+        "path": "/guides/crypto-glossary",
+        "pageviews": 544
+      },
+      {
+        "path": "/earn/layer3",
+        "pageviews": 536
+      }
+    ]
+  },
+  "topHistoricalOutbound": {
+    "last90": [
+      {
+        "url": "https://amzn.to/3onZcId",
+        "clicks": 59
+      },
+      {
+        "url": "https://github.com/WalletConnect/create-eth-app",
+        "clicks": 39
+      },
+      {
+        "url": "https://beta.layer3.xyz/bounties",
+        "clicks": 39
+      },
+      {
+        "url": "https://cryptozombies.io",
+        "clicks": 38
+      },
+      {
+        "url": "https://dacade.org",
+        "clicks": 38
+      },
+      {
+        "url": "https://betterprogramming.pub/how-to-become-a-blockchain-engineer-fa4386a0504f",
+        "clicks": 30
+      },
+      {
+        "url": "https://app.rabbithole.gg",
+        "clicks": 19
+      },
+      {
+        "url": "https://github.com/Aniket-Engg/solidity-school",
+        "clicks": 19
+      },
+      {
+        "url": "https://updraft.cyfrin.io/courses",
+        "clicks": 18
+      },
+      {
+        "url": "https://amzn.to/3JB9I6e",
+        "clicks": 16
+      },
+      {
+        "url": "https://app.dework.xyz",
+        "clicks": 15
+      },
+      {
+        "url": "https://youtube.com/playlist?list=PLJz1HruEnenCXH7KW7wBCEBnBLOVkiqIi",
+        "clicks": 14
+      },
+      {
+        "url": "https://nodeguardians.io",
+        "clicks": 14
+      },
+      {
+        "url": "https://speedrunethereum.com",
+        "clicks": 13
+      },
+      {
+        "url": "https://amzn.to/2WBFXiQ",
+        "clicks": 13
+      },
+      {
+        "url": "https://coinbase.com/earn",
+        "clicks": 13
+      },
+      {
+        "url": "https://gitcoin.co/explorer",
+        "clicks": 12
+      },
+      {
+        "url": "https://github.com/wslyvh/useWeb3/tree/main/content/earn",
+        "clicks": 9
+      },
+      {
+        "url": "https://thegraph.com/grants",
+        "clicks": 8
+      },
+      {
+        "url": "https://ethereum.org/en/contributing",
+        "clicks": 8
+      },
+      {
+        "url": "https://zkhack.dev/whiteboard",
+        "clicks": 8
+      },
+      {
+        "url": "https://cookbook.dev",
+        "clicks": 8
+      },
+      {
+        "url": "https://consensys.github.io/smart-contract-best-practices",
+        "clicks": 8
+      },
+      {
+        "url": "https://github.com/OffcierCia/DeFi-Developer-Road-Map",
+        "clicks": 7
+      },
+      {
+        "url": "https://github.com/ethereumbook/ethereumbook",
+        "clicks": 7
+      }
+    ],
+    "last365": [
+      {
+        "url": "https://amzn.to/3onZcId",
+        "clicks": 651
+      },
+      {
+        "url": "https://github.com/WalletConnect/create-eth-app",
+        "clicks": 346
+      },
+      {
+        "url": "https://amzn.to/3JB9I6e",
+        "clicks": 247
+      },
+      {
+        "url": "https://betterprogramming.pub/how-to-become-a-blockchain-engineer-fa4386a0504f",
+        "clicks": 218
+      },
+      {
+        "url": "https://github.com/Aniket-Engg/solidity-school",
+        "clicks": 215
+      },
+      {
+        "url": "https://cryptozombies.io",
+        "clicks": 215
+      },
+      {
+        "url": "https://amzn.to/2WBFXiQ",
+        "clicks": 195
+      },
+      {
+        "url": "https://updraft.cyfrin.io/courses",
+        "clicks": 160
+      },
+      {
+        "url": "https://beta.layer3.xyz/bounties",
+        "clicks": 151
+      },
+      {
+        "url": "https://dacade.org",
+        "clicks": 131
+      },
+      {
+        "url": "https://speedrunethereum.com",
+        "clicks": 119
+      },
+      {
+        "url": "https://nodeguardians.io",
+        "clicks": 117
+      },
+      {
+        "url": "https://github.com/OffcierCia/DeFi-Developer-Road-Map",
+        "clicks": 113
+      },
+      {
+        "url": "https://coinbase.com/earn",
+        "clicks": 86
+      },
+      {
+        "url": "https://youtube.com/watch?v=gyMwXuJrbJQQ",
+        "clicks": 84
+      },
+      {
+        "url": "https://consensys.github.io/smart-contract-best-practices",
+        "clicks": 79
+      },
+      {
+        "url": "https://learncrypto.com",
+        "clicks": 79
+      },
+      {
+        "url": "https://youtube.com/playlist?list=PLJz1HruEnenCXH7KW7wBCEBnBLOVkiqIi",
+        "clicks": 75
+      },
+      {
+        "url": "https://app.rabbithole.gg",
+        "clicks": 74
+      },
+      {
+        "url": "https://zkhack.dev/whiteboard",
+        "clicks": 70
+      },
+      {
+        "url": "https://app.dework.xyz",
+        "clicks": 67
+      },
+      {
+        "url": "https://freecodecamp.org/news/learn-solidity-handbook",
+        "clicks": 61
+      },
+      {
+        "url": "https://gitcoin.co/explorer",
+        "clicks": 61
+      },
+      {
+        "url": "https://preethikasireddy.com/post/how-does-ethereum-work-anyway",
+        "clicks": 59
+      },
+      {
+        "url": "https://dapp-world.com",
+        "clicks": 53
+      }
+    ],
+    "lifetime": [
+      {
+        "url": "https://amzn.to/3onZcId",
+        "clicks": 12845
+      },
+      {
+        "url": "https://cryptozombies.io",
+        "clicks": 5788
+      },
+      {
+        "url": "https://amzn.to/2WBFXiQ",
+        "clicks": 4949
+      },
+      {
+        "url": "https://betterprogramming.pub/how-to-become-a-blockchain-engineer-fa4386a0504f",
+        "clicks": 4664
+      },
+      {
+        "url": "https://github.com/Aniket-Engg/solidity-school",
+        "clicks": 4462
+      },
+      {
+        "url": "https://a16z.com/crypto-startup-school",
+        "clicks": 3958
+      },
+      {
+        "url": "https://amzn.to/3JB9I6e",
+        "clicks": 3852
+      },
+      {
+        "url": "https://github.com/OffcierCia/DeFi-Developer-Road-Map",
+        "clicks": 3618
+      },
+      {
+        "url": "https://buildspace.so",
+        "clicks": 3230
+      },
+      {
+        "url": "https://damnvulnerabledefi.xyz",
+        "clicks": 2838
+      },
+      {
+        "url": "https://consensys.github.io/smart-contract-best-practices",
+        "clicks": 2502
+      },
+      {
+        "url": "https://dev.to/dabit3/the-complete-guide-to-full-stack-ethereum-development-3j13",
+        "clicks": 2468
+      },
+      {
+        "url": "https://chainshot.com",
+        "clicks": 2389
+      },
+      {
+        "url": "https://amzn.to/3uFEaFZ",
+        "clicks": 2324
+      },
+      {
+        "url": "https://github.com/paulrberg/create-eth-app",
+        "clicks": 2296
+      },
+      {
+        "url": "https://cryptohack.org/challenges",
+        "clicks": 2069
+      },
+      {
+        "url": "https://youtube.com/watch?v=gyMwXuJrbJQQ",
+        "clicks": 2039
+      },
+      {
+        "url": "https://github.com/bkrem/awesome-solidity",
+        "clicks": 1948
+      },
+      {
+        "url": "https://solidity-by-example.org",
+        "clicks": 1897
+      },
+      {
+        "url": "https://youtube.com/playlist?list=PL16WqdAj66SCOdL6XIFbke-XQg2GW_Avg",
+        "clicks": 1808
+      },
+      {
+        "url": "https://30daysofweb3.xyz",
+        "clicks": 1712
+      },
+      {
+        "url": "https://vyper.fun",
+        "clicks": 1601
+      },
+      {
+        "url": "https://ournetwork.mirror.xyz/gP16wLY-9BA1E_ZuOSv1EUAgYGfK9mELNza8cfgMWPQ",
+        "clicks": 1591
+      },
+      {
+        "url": "https://github.com/wslyvh/useWeb3/tree/main/content",
+        "clicks": 1578
+      },
+      {
+        "url": "https://ethernaut.openzeppelin.com",
+        "clicks": 1541
+      }
+    ]
+  }
+}

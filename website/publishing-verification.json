@@ -1,0 +1,14 @@
+{
+  "checkedAt": "2026-11-27T18:16:22.307Z",
+  "mode": "Isolated standalone production artifact with synthetic Outrank HTTP responses",
+  "liveOutrankVerified": false,
+  "checks": [
+    "New remote slug renders full sanitized content, canonical, disclosure, and qualified link without a rebuild",
+    "Remote posts join the blog list while local editorial wins slug collisions",
+    "New remote URL is included in the sitemap",
+    "Authenticated refresh makes an updated article visible without a rebuild",
+    "A confirmed upstream missing article returns 404",
+    "Outage does not fabricate a 404 or a reduced successful sitemap; local guides remain readable"
+  ],
+  "upstreamRequests": 8
+}

@@ -1,0 +1,282 @@
+[
+  {
+    "category": "courses",
+    "slug": "alchemy-university",
+    "title": "Alchemy University",
+    "url": "https://www.alchemy.com/university",
+    "description": "A structured introduction to Ethereum development, with lessons and practical exercises.",
+    "level": "Beginner",
+    "note": "Start with the Ethereum Bootcamp for a guided path through contracts, testing, and full-stack development.",
+    "reviewLabel": "Reference"
+  },
+  {
+    "category": "code-challenges",
+    "slug": "cryptozombies",
+    "title": "CryptoZombies",
+    "url": "https://cryptozombies.io/",
+    "description": "An interactive introduction to Solidity through a game-building tutorial.",
+    "level": "Beginner",
+    "note": "Work through the Solidity lessons, then rebuild a feature from memory to practice the language.",
+    "reviewLabel": "Reference"
+  },
+  {
+    "category": "code-challenges",
+    "slug": "speedrun-ethereum",
+    "title": "Speedrun Ethereum",
+    "url": "https://speedrunethereum.com/",
+    "description": "Build a portfolio of small Ethereum applications, progressing from simple contracts to full-stack projects.",
+    "level": "Beginner",
+    "note": "Start with the first challenge and build up a portfolio of working Ethereum applications.",
+    "reviewLabel": "Reference"
+  },
+  {
+    "category": "code-challenges",
+    "slug": "the-ethernaut",
+    "title": "Ethernaut",
+    "url": "https://ethernaut.openzeppelin.com/",
+    "description": "A set of vulnerable smart contracts to investigate and exploit in a learning environment.",
+    "level": "Intermediate",
+    "note": "Read the contract, form a hypothesis, and test it against the challenge instance.",
+    "reviewLabel": "Reference"
+  },
+  {
+    "category": "starter-kits",
+    "slug": "scaffold-eth",
+    "title": "Scaffold-ETH 2",
+    "url": "https://scaffoldeth.io/",
+    "description": "A full-stack starter connecting Solidity contracts to a React interface, with a local development workflow.",
+    "level": "Intermediate",
+    "note": "Run the local network, deploy the example contract, and explore how the frontend connects to it.",
+    "reviewLabel": "Repository active"
+  },
+  {
+    "category": "starter-kits",
+    "slug": "solidity-template",
+    "title": "Hardhat Solidity template",
+    "url": "https://github.com/PaulRBerg/hardhat-template",
+    "description": "A Solidity project template for developers who want a focused contract development setup.",
+    "level": "Intermediate",
+    "note": "Use this template for a contract-focused Hardhat project with a ready-made development workflow.",
+    "reviewLabel": "Repository active"
+  },
+  {
+    "category": "starter-kits",
+    "slug": "noir-starter",
+    "title": "Noir starters",
+    "url": "https://github.com/AztecProtocol/noir-starter",
+    "description": "Starter projects for experimenting with zero-knowledge applications using Noir.",
+    "level": "Advanced",
+    "note": "Choose a starter, follow its setup instructions, and run the example circuit.",
+    "reviewLabel": "Repository active"
+  },
+  {
+    "category": "websites",
+    "slug": "ethereum-org-developer-portal",
+    "title": "Ethereum developer portal",
+    "url": "https://ethereum.org/en/developers/",
+    "description": "The main reference point for Ethereum concepts, documentation, development tools, and tutorials.",
+    "level": "Beginner",
+    "note": "Use this as a map, then choose one small topic or project.",
+    "reviewLabel": "Reference"
+  },
+  {
+    "category": "websites",
+    "slug": "solidity-by-example",
+    "title": "Solidity by Example",
+    "url": "https://solidity-by-example.org/",
+    "description": "Short Solidity examples that isolate individual language features and contract patterns.",
+    "level": "Beginner",
+    "note": "Compile an example, change one input or condition, and compare the result with your prediction.",
+    "reviewLabel": "Reference"
+  },
+  {
+    "category": "websites",
+    "slug": "evm-codes",
+    "title": "EVM Codes",
+    "url": "https://www.evm.codes/",
+    "description": "An interactive reference for Ethereum Virtual Machine instructions and execution.",
+    "level": "Advanced",
+    "note": "Useful when a trace, opcode, or low-level behavior needs a closer look.",
+    "reviewLabel": "Reference"
+  },
+  {
+    "category": "books",
+    "slug": "mastering-ethereum",
+    "title": "Mastering Ethereum",
+    "url": "https://github.com/ethereumbook/ethereumbook",
+    "description": "An open reference covering Ethereum's architecture, accounts, transactions, and smart contracts.",
+    "level": "Intermediate",
+    "note": "Start with accounts and transactions, then use the later chapters to explore contracts and the EVM.",
+    "reviewLabel": "Repository active"
+  },
+  {
+    "category": "books",
+    "slug": "foundry-book",
+    "title": "Foundry documentation",
+    "url": "https://getfoundry.sh/",
+    "description": "The reference for Foundry's smart contract build, test, scripting, and local network tools.",
+    "level": "Intermediate",
+    "note": "Consult the documentation matching the installed tool version.",
+    "reviewLabel": "Reference"
+  },
+  {
+    "category": "books",
+    "slug": "evm-from-scratch",
+    "title": "Build the EVM from scratch",
+    "url": "https://www.evm-from-scratch.app/",
+    "description": "A practical learning resource for understanding EVM behavior by implementing its parts.",
+    "level": "Advanced",
+    "note": "Best approached after learning how transactions and smart contracts work.",
+    "reviewLabel": "Reference"
+  },
+  {
+    "category": "podcasts",
+    "slug": "zero-knowledge",
+    "title": "Zero Knowledge",
+    "url": "https://zeroknowledge.fm/",
+    "description": "Technical conversations with people researching and building cryptography and zero-knowledge systems.",
+    "level": "Advanced",
+    "note": "Choose an episode by topic instead of trying to follow the full archive.",
+    "reviewLabel": "Reference"
+  },
+  {
+    "category": "podcasts",
+    "slug": "epicenter",
+    "title": "Epicenter",
+    "url": "https://epicenter.tv/",
+    "description": "Long-form conversations about blockchain protocols, infrastructure, and the people building them.",
+    "level": "Intermediate",
+    "note": "Choose an episode about a protocol or engineering topic you are working with.",
+    "reviewLabel": "Reference"
+  },
+  {
+    "category": "podcasts",
+    "slug": "into-the-bytecode",
+    "title": "Into the Bytecode interview archive",
+    "url": "https://sinahab.com/",
+    "description": "Sina Habibian’s interview archive, including conversations about Ethereum, zero-knowledge systems, and public goods.",
+    "level": "Intermediate",
+    "note": "Browse Sina Habibian’s interviews with protocol builders, researchers, and open-source contributors.",
+    "reviewLabel": "Historical"
+  },
+  {
+    "category": "books",
+    "slug": "ethereum-the-infinite-garden",
+    "title": "Vitalik: An Ethereum Story",
+    "url": "https://ethereumfilm.xyz/watch-the-film",
+    "description": "A documentary about Vitalik Buterin and the people and ideas surrounding Ethereum.",
+    "level": "Beginner",
+    "note": "Use the official film site to find a screening or streaming option.",
+    "reviewLabel": "Historical"
+  },
+  {
+    "category": "books",
+    "slug": "banking-on-bitcoin",
+    "title": "Banking on Bitcoin",
+    "url": "https://www.imdb.com/title/tt5033790/",
+    "description": "A documentary following the early history and public debate around Bitcoin.",
+    "level": "Beginner",
+    "note": "A documentary about Bitcoin’s early development and the debate around its adoption.",
+    "reviewLabel": "Historical"
+  },
+  {
+    "category": "books",
+    "slug": "trust-machine-the-story-of-blockchain",
+    "title": "Trust Machine: The Story of Blockchain",
+    "url": "https://www.imdb.com/title/tt7407496/",
+    "description": "A documentary exploring blockchain's origins and some of the ambitions behind the technology.",
+    "level": "Beginner",
+    "note": "Explore the people and ideas behind the early blockchain movement.",
+    "reviewLabel": "Historical"
+  },
+  {
+    "category": "courses",
+    "slug": "cryptohack",
+    "title": "CryptoHack",
+    "url": "https://cryptohack.org/courses/",
+    "description": "Interactive courses in the mathematics and building blocks of cryptography.",
+    "level": "Intermediate",
+    "note": "Begin with the introductory course, then progress through modular arithmetic and cryptographic systems.",
+    "reviewLabel": "Reference"
+  },
+  {
+    "category": "courses",
+    "slug": "zkhack-whiteboard",
+    "title": "ZK Whiteboard Sessions",
+    "url": "https://zkhack.dev/whiteboard/",
+    "description": "An educational video series about the ideas behind zero-knowledge proof systems.",
+    "level": "Advanced",
+    "note": "Start with the introductory modules and keep notes on the mathematical concepts used in each session.",
+    "reviewLabel": "Reference"
+  },
+  {
+    "category": "code-challenges",
+    "slug": "damn-vulnerable-defi",
+    "title": "Damn Vulnerable DeFi",
+    "url": "https://www.damnvulnerabledefi.xyz/",
+    "description": "A practical training ground for investigating intentionally vulnerable DeFi contracts.",
+    "level": "Advanced",
+    "note": "Run a challenge locally, inspect its contracts, and write a test that demonstrates the vulnerability.",
+    "reviewLabel": "Reference"
+  },
+  {
+    "category": "books",
+    "slug": "the-cryptopians",
+    "title": "The Cryptopians",
+    "url": "https://laurashin.com/book/",
+    "description": "Laura Shin’s history of Ethereum’s founding, the people behind it, and the conflicts that shaped its early years.",
+    "level": "Beginner",
+    "note": "Read Laura Shin’s account of Ethereum’s founding, its personalities, and the events surrounding The DAO.",
+    "reviewLabel": "Reference"
+  },
+  {
+    "category": "books",
+    "slug": "token-economy",
+    "title": "Token Economy",
+    "url": "https://www.token.kitchen/token-economy",
+    "description": "Shermin Voshmgir’s book about blockchain systems, token design, and decentralized organizations.",
+    "level": "Intermediate",
+    "note": "The third edition, published in April 2025, covers blockchain architecture, token design, and decentralized organizations.",
+    "reviewLabel": "Reference"
+  },
+  {
+    "category": "websites",
+    "slug": "awesome-solidity",
+    "title": "Awesome Solidity",
+    "url": "https://github.com/bkrem/awesome-solidity",
+    "description": "An actively updated reference list of Solidity learning material, libraries, and development tools.",
+    "level": "Intermediate",
+    "note": "Browse by topic to find Solidity libraries, development tools, and learning material.",
+    "reviewLabel": "Repository active"
+  },
+  {
+    "category": "websites",
+    "slug": "defi-developer-roadmap",
+    "title": "DeFi Developer Roadmap",
+    "url": "https://github.com/OffcierCia/DeFi-Developer-Road-Map",
+    "description": "A broad developer handbook covering tools, references, and security considerations for decentralized applications.",
+    "level": "Intermediate",
+    "note": "Use the roadmap to find the tools and references for the part of your application you are building.",
+    "reviewLabel": "Repository active"
+  },
+  {
+    "category": "websites",
+    "slug": "eth-sh",
+    "title": "ETH.sh",
+    "url": "https://eth.sh/",
+    "description": "A browser-based Ethereum toolkit for decoding calldata, inspecting contracts, compiling Solidity, and querying chain data.",
+    "level": "Intermediate",
+    "note": "Open the calldata decoder, contract explorer, or RPC console to inspect the transaction or contract you are working with.",
+    "reviewLabel": "Reference"
+  },
+  {
+    "category": "websites",
+    "slug": "ethskills",
+    "title": "ETHSkills",
+    "url": "https://ethskills.com/",
+    "description": "Ethereum knowledge for AI coding agents, covering Solidity, testing, wallets, frontend development, and security.",
+    "level": "Intermediate",
+    "note": "Read the overview and choose a topic to give your coding agent the Ethereum context it needs for your project.",
+    "reviewLabel": "Reference"
+  }
+]

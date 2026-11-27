@@ -1,0 +1,100 @@
+{
+  "checkedAt": "2026-11-27T18:20:42.460955+00:00",
+  "productId": "eb5edb7d-21b2-4646-8455-6e74d2e9075f",
+  "site": "https://www.useweb3.xyz",
+  "enrollmentCompleted": true,
+  "eligible": true,
+  "status": "eligible",
+  "checks": [
+    {
+      "key": "gsc_data",
+      "label": "Google Search Console connected",
+      "pass": true,
+      "actual": 1,
+      "required": 1,
+      "unit": "boolean",
+      "detail": "Search Console is connected."
+    },
+    {
+      "key": "domain_rating",
+      "label": "Domain Rating",
+      "pass": true,
+      "actual": 38,
+      "required": 30,
+      "unit": "rating",
+      "detail": "Your Domain Rating is 38. A minimum of 30 is required."
+    },
+    {
+      "key": "monthly_clicks",
+      "label": "Monthly organic clicks",
+      "pass": true,
+      "actual": 100,
+      "required": 50,
+      "unit": "clicks_per_month",
+      "detail": "You average 100 organic clicks/mo over the last 90 days. A minimum of 50 is required."
+    },
+    {
+      "key": "gsc_history",
+      "label": "Search Console history",
+      "pass": true,
+      "actual": 16,
+      "required": 3,
+      "unit": "months",
+      "detail": "You have 16 months of Search Console history. A minimum of 3 months is required."
+    },
+    {
+      "key": "marketplace_integration",
+      "label": "Publishing integration connected",
+      "pass": true,
+      "actual": 1,
+      "required": 1,
+      "unit": "boolean",
+      "detail": "Your marketplace publishing integration is connected."
+    },
+    {
+      "key": "content_policy",
+      "label": "Content policy",
+      "pass": true,
+      "actual": 1,
+      "required": 1,
+      "unit": "boolean",
+      "detail": "Your site meets our marketplace content policy."
+    }
+  ],
+  "snapshot": {
+    "domainRating": 38,
+    "monthlyAvgClicks": 100,
+    "clicksInWindow": 300,
+    "gscHistoryMonths": 16,
+    "earliestDataDate": "2025-07-24",
+    "gscConnected": true,
+    "gscDataAvailable": true,
+    "gscStatus": "success",
+    "marketplaceIntegrationConnected": true,
+    "outrankBlogHosted": false,
+    "sharedPlatformHost": null,
+    "contentPolicyBlocked": false,
+    "contentPolicyReason": null,
+    "gscRequirementWaived": false,
+    "evaluatedAt": "2026-11-27T18:13:25.760Z"
+  },
+  "gscProperty": "sc-domain:useweb3.xyz",
+  "marketplaceIntegration": {
+    "type": "nextjs-blog",
+    "id": "abc1465d-91da-4587-919c-c19f4dd35cd4"
+  },
+  "settings": {
+    "isActive": true,
+    "approvalMode": false,
+    "dailyArticleLimit": 1,
+    "publishingDays": [
+      1,
+      3,
+      5
+    ],
+    "eligibilityStatus": "eligible"
+  },
+  "payoutDetails": "Deferred by owner; entered on Outrank Payouts page later",
+  "placementsTotal": 0,
+  "realPlacementPublished": false
+}

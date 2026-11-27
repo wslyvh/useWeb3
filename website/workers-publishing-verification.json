@@ -1,0 +1,14 @@
+{
+  "checkedAt": "2026-11-27T18:16:22.909Z",
+  "mode": "Isolated Miniflare Workers runtime with synthetic Outrank responses; no production cache or external API requests",
+  "liveOutrankVerified": false,
+  "checks": [
+    "New Outrank slug renders through the official SDK in the Workers runtime with sanitized sponsored links",
+    "Runtime blog includes remote posts and the bundled local articles without filesystem access",
+    "Remote article appears in the runtime sitemap",
+    "Authenticated tag invalidation updates the article through R2 and Durable Objects",
+    "An upstream missing article returns a real 404",
+    "An upstream outage preserves local guides and does not publish a reduced sitemap or false article 404"
+  ],
+  "upstreamRequests": 12
+}

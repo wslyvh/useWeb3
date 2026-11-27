@@ -1,0 +1,46 @@
+{
+  "name": "useweb3-restored",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "predev": "node scripts/bundle-content.mjs",
+    "dev": "next dev --hostname 127.0.0.1",
+    "prebuild": "node scripts/bundle-content.mjs",
+    "build": "next build",
+    "build:cloudflare": "opennextjs-cloudflare build",
+    "preview:cloudflare": "opennextjs-cloudflare preview",
+    "deploy:cloudflare": "opennextjs-cloudflare deploy",
+    "pretest": "node scripts/bundle-content.mjs",
+    "start": "next start --hostname 0.0.0.0",
+    "precheck": "node scripts/bundle-content.mjs",
+    "check": "tsc --noEmit",
+    "test": "node --conditions=react-server --experimental-strip-types tests/content.test.mjs",
+    "test:publishing": "node tests/outrank-integration.mjs",
+    "check:links": "node scripts/check-links.mjs",
+    "test:publishing:cloudflare": "wrangler deploy --dry-run --outdir .open-next/dry-run && node tests/cloudflare-publishing.mjs"
+  },
+  "dependencies": {
+    "axios": "1.21.1",
+    "gray-matter": "4.0.3",
+    "marked": "18.3.0",
+    "next": "16.4.6",
+    "outrank-next-js-blog": "0.1.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "sanitize-html": "2.18.2",
+    "server-only": "0.0.1"
+  },
+  "devDependencies": {
+    "@opennextjs/cloudflare": "1.20.19",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/sanitize-html": "^2.16.0",
+    "typescript": "^5.9.0",
+    "wrangler": "4.169.0"
+  }
+}

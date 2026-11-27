@@ -1,0 +1,38 @@
+{
+  "deployedAt": "2026-11-27T20:16:54.01916Z",
+  "checkedAt": "2026-11-27T20:17:47.227Z",
+  "worker": "useweb3-restored",
+  "version": "f755f3aa-3850-422c-b2f4-4938ae54674a",
+  "domains": [
+    {
+      "hostname": "useweb3.xyz",
+      "worker": "useweb3-restored",
+      "enabled": true,
+      "previewsEnabled": false
+    },
+    {
+      "hostname": "www.useweb3.xyz",
+      "worker": "useweb3-restored",
+      "enabled": true,
+      "previewsEnabled": false
+    }
+  ],
+  "preview": "https://useweb3-restored.cloudflare-12d.workers.dev",
+  "retirementWorker": "useweb3-static",
+  "retirementVersion": "7b6619ec-9f40-421b-a78c-cfc717ae79d6",
+  "cacheBucket": "useweb3-next-cache",
+  "configuredSecretNames": [
+    "OUTRANK_BLOG_API_KEY",
+    "REVALIDATE_SECRET"
+  ],
+  "outrankConnected": true,
+  "rollbackSnapshot": "/tmp/useweb3-deployment-backup",
+  "outrankProductId": "eb5edb7d-21b2-4646-8455-6e74d2e9075f",
+  "marketplaceIntegrationId": "abc1465d-91da-4587-919c-c19f4dd35cd4",
+  "previousVersion": "c0c28b23-2535-46ed-b6ea-f9460ef9a213",
+  "analytics": {
+    "provider": "Umami",
+    "scriptUrl": "https://stats.westech.studio/script.js",
+    "websiteId": "87047ff9-e6a6-4091-86ee-4bf7dee8b68d"
+  }
+}

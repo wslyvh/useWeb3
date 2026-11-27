@@ -1,0 +1,376 @@
+{
+  "checkedAt": "2026-11-27T18:18:37.497Z",
+  "base": "https://www.useweb3.xyz",
+  "browserVerification": "Not performed: installed OS Chromium is behind current Linux security release",
+  "checks": [
+    {
+      "name": "robots",
+      "status": 200,
+      "contentType": "text/plain"
+    },
+    {
+      "name": "sitemap",
+      "status": 200,
+      "urls": 48
+    },
+    {
+      "name": "page",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/about",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/privacy",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/contribute",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/blog",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/courses",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/code-challenges",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/starter-kits",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/websites",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/books",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/podcasts",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/guides",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/courses/alchemy-university",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/code-challenges/cryptozombies",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/code-challenges/speedrun-ethereum",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/code-challenges/the-ethernaut",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/starter-kits/scaffold-eth",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/starter-kits/solidity-template",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/starter-kits/noir-starter",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/websites/ethereum-org-developer-portal",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/websites/solidity-by-example",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/websites/evm-codes",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/books/mastering-ethereum",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/books/foundry-book",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/books/evm-from-scratch",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/podcasts/zero-knowledge",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/podcasts/epicenter",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/podcasts/into-the-bytecode",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/books/ethereum-the-infinite-garden",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/books/banking-on-bitcoin",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/books/trust-machine-the-story-of-blockchain",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/courses/cryptohack",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/courses/zkhack-whiteboard",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/code-challenges/damn-vulnerable-defi",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/books/the-cryptopians",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/books/token-economy",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/websites/awesome-solidity",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/websites/defi-developer-roadmap",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/websites/eth-sh",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/websites/ethskills",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/guides/crypto-glossary",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/guides/what-is-web3",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/guides/clean-contracts",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/guides/beginners-guide-to-web3",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/guides/best-resources-to-learn-solidity",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/blog/wallet-checklist-for-learning",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/blog/first-ethereum-project",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/blog/choose-a-web3-course",
+      "status": 200
+    },
+    {
+      "name": "internal-links-and-directory",
+      "uniqueInternalLinks": 48,
+      "requestedAdditions": 5
+    },
+    {
+      "name": "missing-page",
+      "path": "/does-not-exist",
+      "status": 404
+    },
+    {
+      "name": "missing-page",
+      "path": "/courses/not-a-resource",
+      "status": 404
+    },
+    {
+      "name": "missing-page",
+      "path": "/blog/not-a-published-article",
+      "status": 404
+    },
+    {
+      "name": "missing-page",
+      "path": "/code-challenges/node-guardians",
+      "status": 404
+    },
+    {
+      "name": "missing-page",
+      "path": "/jobs",
+      "status": 404
+    },
+    {
+      "name": "missing-page",
+      "path": "/tutorials",
+      "status": 404
+    },
+    {
+      "name": "missing-page",
+      "path": "/videos",
+      "status": 404
+    },
+    {
+      "name": "missing-page",
+      "path": "/earn",
+      "status": 404
+    },
+    {
+      "name": "missing-page",
+      "path": "/grants",
+      "status": 404
+    },
+    {
+      "name": "missing-page",
+      "path": "/earn/dacade",
+      "status": 404
+    },
+    {
+      "name": "documentary-redirect",
+      "path": "/movies",
+      "destination": "/books",
+      "status": 308
+    },
+    {
+      "name": "documentary-redirect",
+      "path": "/movies/ethereum-the-infinite-garden",
+      "destination": "/books/ethereum-the-infinite-garden",
+      "status": 308
+    },
+    {
+      "name": "documentary-redirect",
+      "path": "/movies/banking-on-bitcoin",
+      "destination": "/books/banking-on-bitcoin",
+      "status": 308
+    },
+    {
+      "name": "documentary-redirect",
+      "path": "/movies/trust-machine-the-story-of-blockchain",
+      "destination": "/books/trust-machine-the-story-of-blockchain",
+      "status": 308
+    },
+    {
+      "name": "legacy-redirect",
+      "path": "/gas",
+      "location": "https://www.ethgastracker.com/"
+    },
+    {
+      "name": "legacy-redirect",
+      "path": "/gas/base",
+      "location": "https://www.ethgastracker.com/network/base"
+    },
+    {
+      "name": "legacy-redirect",
+      "path": "/gas/arbitrum",
+      "location": "https://www.ethgastracker.com/network/arbitrum"
+    },
+    {
+      "name": "legacy-redirect",
+      "path": "/gas/optimism",
+      "location": "https://www.ethgastracker.com/network/optimism"
+    },
+    {
+      "name": "canonical-host-redirect",
+      "status": 308,
+      "location": "https://www.useweb3.xyz/guides/clean-contracts?source=test"
+    },
+    {
+      "name": "revalidation-auth",
+      "status": 401
+    },
+    {
+      "name": "revalidation-auth",
+      "status": 401
+    },
+    {
+      "name": "assets",
+      "staticAssets": 9,
+      "imageStatus": 200,
+      "iconStatus": 200,
+      "originalLogoStatus": 200
+    }
+  ]
+}

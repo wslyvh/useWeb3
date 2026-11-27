@@ -37,3 +37,6 @@ yarn-error.log*
 
 # vercel
 .vercel
+
+/archive/*
+!/archive/legacy-site/

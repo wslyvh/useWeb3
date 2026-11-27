@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "ethstars",
+    "title": "ETHStars",
+    "url": "https://ethstars.xyz/",
+    "label": "Ethereum opportunities",
+    "description": "Find Ethereum jobs, fellowships, hackathons, and ecosystem projects.",
+    "action": "Explore opportunities"
+  },
+  {
+    "slug": "crypto-jobs-list",
+    "title": "CryptoJobsList",
+    "url": "https://cryptojobslist.com/",
+    "label": "Web3 careers",
+    "description": "Browse engineering, product, and other roles across crypto and Web3 companies.",
+    "action": "Browse jobs"
+  },
+  {
+    "slug": "eth-community-store",
+    "title": "ETH Community Store",
+    "url": "https://ethcommunity.store/",
+    "label": "Community goods",
+    "description": "Ethereum apparel and accessories featuring designs from community creators.",
+    "action": "Visit the store"
+  }
+]

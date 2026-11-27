@@ -1,0 +1,62 @@
+{
+  "reviewedOn": "2026-11-27",
+  "scope": "Public repository archive status and last push, plus official resource content. A recent push is evidence of activity, not proof of support or quality.",
+  "repositories": [
+    {
+      "repository": "scaffold-eth/scaffold-eth-2",
+      "source": "https://api.github.com/repos/scaffold-eth/scaffold-eth-2",
+      "archived": false,
+      "lastPush": "2026-11-27T12:40:21Z",
+      "defaultBranch": "main"
+    },
+    {
+      "repository": "PaulRBerg/hardhat-template",
+      "source": "https://api.github.com/repos/PaulRBerg/hardhat-template",
+      "archived": false,
+      "lastPush": "2026-10-30T14:45:53Z",
+      "defaultBranch": "main"
+    },
+    {
+      "repository": "AztecProtocol/noir-starter",
+      "source": "https://api.github.com/repos/AztecProtocol/noir-starter",
+      "archived": false,
+      "lastPush": "2026-07-13T08:10:08Z",
+      "defaultBranch": "main"
+    },
+    {
+      "repository": "ethereumbook/ethereumbook",
+      "source": "https://api.github.com/repos/ethereumbook/ethereumbook",
+      "archived": false,
+      "lastPush": "2026-10-12T18:12:35Z",
+      "defaultBranch": "develop"
+    },
+    {
+      "repository": "Aniket-Engg/solidity-school",
+      "source": "https://api.github.com/repos/Aniket-Engg/solidity-school",
+      "archived": false,
+      "lastPush": "2025-05-15T15:34:13Z",
+      "defaultBranch": "master"
+    },
+    {
+      "repository": "WalletConnect/create-eth-app",
+      "source": "https://api.github.com/repos/WalletConnect/create-eth-app",
+      "archived": true,
+      "lastPush": "2024-04-10T08:13:43Z",
+      "defaultBranch": "develop"
+    },
+    {
+      "repository": "bkrem/awesome-solidity",
+      "source": "https://api.github.com/repos/bkrem/awesome-solidity",
+      "archived": false,
+      "lastPush": "2026-11-18T09:01:46Z",
+      "defaultBranch": "gh-pages"
+    },
+    {
+      "repository": "OffcierCia/DeFi-Developer-Road-Map",
+      "source": "https://api.github.com/repos/OffcierCia/DeFi-Developer-Road-Map",
+      "archived": false,
+      "lastPush": "2026-11-03T17:59:50Z",
+      "defaultBranch": "main"
+    }
+  ]
+}

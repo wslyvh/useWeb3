@@ -1,0 +1,223 @@
+{
+  "checkedAt": "2026-11-27T17:17:22.703Z",
+  "method": "HTTP GET with redirect and title inspection; not a functional browser test",
+  "results": [
+    {
+      "slug": "books/banking-on-bitcoin",
+      "url": "https://www.imdb.com/title/tt5033790/",
+      "finalUrl": "https://www.imdb.com/title/tt5033790/",
+      "status": 202,
+      "title": null
+    },
+    {
+      "slug": "books/ethereum-the-infinite-garden",
+      "url": "https://ethereumfilm.xyz/watch-the-film",
+      "finalUrl": "https://ethereumfilm.xyz/watch-the-film",
+      "status": 200,
+      "title": "Watch"
+    },
+    {
+      "slug": "books/evm-from-scratch",
+      "url": "https://www.evm-from-scratch.app/",
+      "finalUrl": "https://www.evm-from-scratch.app/",
+      "status": 200,
+      "title": null
+    },
+    {
+      "slug": "books/foundry-book",
+      "url": "https://getfoundry.sh/",
+      "finalUrl": "https://www.getfoundry.sh/",
+      "status": 200,
+      "title": "Foundry - Ethereum Development Framework – foundry - Ethereum Development Framework"
+    },
+    {
+      "slug": "books/mastering-ethereum",
+      "url": "https://github.com/ethereumbook/ethereumbook",
+      "finalUrl": "https://github.com/ethereumbook/ethereumbook",
+      "status": 200,
+      "title": "GitHub - ethereumbook/ethereumbook: Mastering Ethereum: 2nd Edition, by Andreas M. Antonopoulos, Gavin Wood, Carlo Parisi, Alessandro Mazza, Niccolò Pozzolini · GitHub"
+    },
+    {
+      "slug": "books/the-cryptopians",
+      "url": "https://laurashin.com/book/",
+      "finalUrl": "https://laurashin.com/book/",
+      "status": 200,
+      "title": "The Book - Laura Shin"
+    },
+    {
+      "slug": "books/token-economy",
+      "url": "https://www.token.kitchen/token-economy",
+      "finalUrl": "https://token.kitchen/token-economy",
+      "status": 200,
+      "title": "Token Economy (Third Edition) by Shermin Voshmgir"
+    },
+    {
+      "slug": "books/trust-machine-the-story-of-blockchain",
+      "url": "https://www.imdb.com/title/tt7407496/",
+      "finalUrl": "https://www.imdb.com/title/tt7407496/",
+      "status": 202,
+      "title": null
+    },
+    {
+      "slug": "code-challenges/cryptozombies",
+      "url": "https://cryptozombies.io/",
+      "finalUrl": "https://cryptozombies.io/",
+      "status": 200,
+      "title": "#1 Solidity Tutorial & Ethereum Blockchain Programming Course | CryptoZombies"
+    },
+    {
+      "slug": "code-challenges/damn-vulnerable-defi",
+      "url": "https://www.damnvulnerabledefi.xyz/",
+      "finalUrl": "https://www.damnvulnerabledefi.xyz/",
+      "status": 200,
+      "title": "Damn Vulnerable DeFi"
+    },
+    {
+      "slug": "code-challenges/speedrun-ethereum",
+      "url": "https://speedrunethereum.com/",
+      "finalUrl": "https://speedrunethereum.com/",
+      "status": 200,
+      "title": "Speedrun Ethereum: Learn Solidity Development Through Interactive Challenges"
+    },
+    {
+      "slug": "code-challenges/the-ethernaut",
+      "url": "https://ethernaut.openzeppelin.com/",
+      "finalUrl": "https://ethernaut.openzeppelin.com/",
+      "status": 200,
+      "title": "The Ethernaut"
+    },
+    {
+      "slug": "community/crypto-jobs-list",
+      "url": "https://cryptojobslist.com/",
+      "finalUrl": "https://cryptojobslist.com/",
+      "status": 403,
+      "title": "Just a moment..."
+    },
+    {
+      "slug": "community/eth-community-store",
+      "url": "https://ethcommunity.store/",
+      "finalUrl": "https://ethcommunity.store/",
+      "status": 200,
+      "title": "ETH Community Store"
+    },
+    {
+      "slug": "community/ethstars",
+      "url": "https://ethstars.xyz/",
+      "finalUrl": "https://ethstars.xyz/",
+      "status": 200,
+      "title": "ETHStars - Ethereum Opportunities"
+    },
+    {
+      "slug": "courses/alchemy-university",
+      "url": "https://www.alchemy.com/university",
+      "finalUrl": "https://www.alchemy.com/university",
+      "status": 200,
+      "title": "Alchemy University - Where Builders Learn to Build"
+    },
+    {
+      "slug": "courses/cryptohack",
+      "url": "https://cryptohack.org/courses/",
+      "finalUrl": "https://cryptohack.org/courses/",
+      "status": 200,
+      "title": "CryptoHack &ndash; Courses"
+    },
+    {
+      "slug": "courses/zkhack-whiteboard",
+      "url": "https://zkhack.dev/whiteboard/",
+      "finalUrl": "https://zkhack.dev/whiteboard/",
+      "status": 200,
+      "title": "ZK Whiteboard Sessions - ZK Hack"
+    },
+    {
+      "slug": "podcasts/epicenter",
+      "url": "https://epicenter.tv/",
+      "finalUrl": "https://epicenter.tv/",
+      "status": 200,
+      "title": "Epicenter - The Most Trusted Voice in Crypto"
+    },
+    {
+      "slug": "podcasts/into-the-bytecode",
+      "url": "https://sinahab.com/",
+      "finalUrl": "https://sinahab.com/",
+      "status": 200,
+      "title": "Sina Habibian"
+    },
+    {
+      "slug": "podcasts/zero-knowledge",
+      "url": "https://zeroknowledge.fm/",
+      "finalUrl": "https://zeroknowledge.fm/",
+      "status": 200,
+      "title": "ZK Podcast: Home"
+    },
+    {
+      "slug": "starter-kits/noir-starter",
+      "url": "https://github.com/AztecProtocol/noir-starter",
+      "finalUrl": "https://github.com/AztecProtocol/noir-starter",
+      "status": 200,
+      "title": "GitHub - AztecProtocol/noir-starter · GitHub"
+    },
+    {
+      "slug": "starter-kits/scaffold-eth",
+      "url": "https://scaffoldeth.io/",
+      "finalUrl": "https://scaffoldeth.io/",
+      "status": 200,
+      "title": "Scaffold-ETH 2 - Open source toolkit to build dApps on Ethereum"
+    },
+    {
+      "slug": "starter-kits/solidity-template",
+      "url": "https://github.com/PaulRBerg/hardhat-template",
+      "finalUrl": "https://github.com/PaulRBerg/hardhat-template",
+      "status": 200,
+      "title": "GitHub - PaulRBerg/hardhat-template: Hardhat-based template for developing Solidity smart contracts · GitHub"
+    },
+    {
+      "slug": "websites/awesome-solidity",
+      "url": "https://github.com/bkrem/awesome-solidity",
+      "finalUrl": "https://github.com/bkrem/awesome-solidity",
+      "status": 200,
+      "title": "GitHub - bkrem/awesome-solidity: ⟠ A curated list of awesome Solidity resources, libraries, tools and more · GitHub"
+    },
+    {
+      "slug": "websites/defi-developer-roadmap",
+      "url": "https://github.com/OffcierCia/DeFi-Developer-Road-Map",
+      "finalUrl": "https://github.com/OffcierCia/DeFi-Developer-Road-Map",
+      "status": 200,
+      "title": "GitHub - OffcierCia/DeFi-Developer-Road-Map: DeFi Developer roadmap is a curated Developer handbook which includes a list of the best tools for DApps development, resources and references! · GitHub"
+    },
+    {
+      "slug": "websites/eth-sh",
+      "url": "https://eth.sh/",
+      "finalUrl": "https://eth.sh/",
+      "status": 200,
+      "title": "ETH.sh | The Ultimate Ethereum Toolkit"
+    },
+    {
+      "slug": "websites/ethereum-org-developer-portal",
+      "url": "https://ethereum.org/en/developers/",
+      "finalUrl": "https://ethereum.org/developers/",
+      "status": 200,
+      "title": "Ethereum Developer Resources | ethereum.org"
+    },
+    {
+      "slug": "websites/ethskills",
+      "url": "https://ethskills.com/",
+      "finalUrl": "https://ethskills.com/",
+      "status": 200,
+      "title": "ETHSKILLS — Ethereum Knowledge for AI Agents"
+    },
+    {
+      "slug": "websites/evm-codes",
+      "url": "https://www.evm.codes/",
+      "finalUrl": "https://www.evm.codes/",
+      "status": 200,
+      "title": "EVM Codes - An Ethereum Virtual Machine Opcodes Interactive Reference"
+    },
+    {
+      "slug": "websites/solidity-by-example",
+      "url": "https://solidity-by-example.org/",
+      "finalUrl": "https://solidity-by-example.org/",
+      "status": 200,
+      "title": "Solidity by Example"
+    }
+  ]
+}

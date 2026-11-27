@@ -1,0 +1,17 @@
+{
+  "checkedAt": "2026-11-27T18:20:42.460955+00:00",
+  "productId": "eb5edb7d-21b2-4646-8455-6e74d2e9075f",
+  "integrationId": "abc1465d-91da-4587-919c-c19f4dd35cd4",
+  "officialSdkRead": true,
+  "publishedArticles": 0,
+  "realPlacementPublished": false,
+  "cloudflareRuntimeRead": true,
+  "transport": "Axios Fetch adapter via the official Outrank SDK",
+  "publicChecks": {
+    "cacheRefresh": 200,
+    "blog": 200,
+    "sitemap": 200,
+    "sitemapUrls": 48,
+    "confirmedMissingRemoteArticle": 404
+  }
+}

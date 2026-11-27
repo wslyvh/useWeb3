@@ -1,0 +1,22 @@
+{
+  "reviewedOn": "2026-11-27",
+  "method": "YouTube oEmbed metadata; channel URLs may not support oEmbed",
+  "results": [
+    {
+      "url": "https://www.youtube.com/watch?v=_160oMzblY8",
+      "status": 200,
+      "title": "Blockchain 101 - A Visual Demo",
+      "author": "Anders Brownworth"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=gme0uNyIIsE",
+      "status": 200,
+      "title": "Learn Flashbots MEV in 20 mins by building a flashbot",
+      "author": "Merunas Grincalaitis"
+    },
+    {
+      "url": "https://www.youtube.com/@Finematics",
+      "status": 404
+    }
+  ]
+}
