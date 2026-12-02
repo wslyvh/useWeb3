@@ -1,8 +1,8 @@
 {
-  "deployedAt": "2026-11-27T20:16:54.01916Z",
-  "checkedAt": "2026-11-27T20:17:47.227Z",
+  "deployedAt": "2026-12-02T13:11:18.095875Z",
+  "checkedAt": "2026-12-02T13:12:39.104Z",
   "worker": "useweb3-restored",
-  "version": "f755f3aa-3850-422c-b2f4-4938ae54674a",
+  "version": "f89e6c81-45b7-49de-9a47-b6fa2358cb5a",
   "domains": [
     {
       "hostname": "useweb3.xyz",
@@ -29,10 +29,17 @@
   "rollbackSnapshot": "/tmp/useweb3-deployment-backup",
   "outrankProductId": "eb5edb7d-21b2-4646-8455-6e74d2e9075f",
   "marketplaceIntegrationId": "abc1465d-91da-4587-919c-c19f4dd35cd4",
-  "previousVersion": "c0c28b23-2535-46ed-b6ea-f9460ef9a213",
+  "previousVersion": "f755f3aa-3850-422c-b2f4-4938ae54674a",
   "analytics": {
     "provider": "Umami",
     "scriptUrl": "https://stats.westech.studio/script.js",
     "websiteId": "87047ff9-e6a6-4091-86ee-4bf7dee8b68d"
+  },
+  "projectBanner": {
+    "message": "Follow our latest projects: Paperweight and In the Open.",
+    "links": [
+      "https://www.paperweight.email/",
+      "https://www.intheopen.cc/"
+    ]
   }
 }
