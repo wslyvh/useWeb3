@@ -111,6 +111,16 @@
   },
   {
     "category": "books",
+    "slug": "zk-proofs-eli5",
+    "title": "ZK Proofs ELI5",
+    "url": "https://eli5.zksync.io/",
+    "description": "An illustrated introduction to zero-knowledge proofs, with interactive puzzles exploring arithmetic circuits and proofs.",
+    "level": "Beginner",
+    "note": "Read the illustrated chapters, then use the puzzles to practice the concepts.",
+    "reviewLabel": "Reference"
+  },
+  {
+    "category": "books",
     "slug": "foundry-book",
     "title": "Foundry documentation",
     "url": "https://getfoundry.sh/",
@@ -277,6 +287,56 @@
     "description": "Ethereum knowledge for AI coding agents, covering Solidity, testing, wallets, frontend development, and security.",
     "level": "Intermediate",
     "note": "Read the overview and choose a topic to give your coding agent the Ethereum context it needs for your project.",
+    "reviewLabel": "Reference"
+  },
+  {
+    "category": "earn",
+    "slug": "ethglobal",
+    "title": "ETHGlobal",
+    "url": "https://ethglobal.com/events",
+    "description": "Ethereum hackathons where builders form teams, develop projects, and compete for prizes.",
+    "level": "Intermediate",
+    "note": "Find an upcoming event, read its rules and prize tracks, and join with a project idea or a team.",
+    "reviewLabel": "Reference"
+  },
+  {
+    "category": "earn",
+    "slug": "ethstars",
+    "title": "ETHStars",
+    "url": "https://ethstars.xyz/",
+    "description": "An Ethereum opportunity board covering jobs, grants, fellowships, hackathons, and bounties.",
+    "level": "All levels",
+    "note": "Filter by role or opportunity type, then visit the original listing to apply.",
+    "reviewLabel": "Reference"
+  },
+  {
+    "category": "earn",
+    "slug": "crypto-jobs-list",
+    "title": "CryptoJobsList",
+    "url": "https://cryptojobslist.com/",
+    "description": "A job board for engineering, product, research, and other roles at crypto and Web3 companies.",
+    "level": "All levels",
+    "note": "Filter by specialty, location, or remote work to find roles that match your experience.",
+    "reviewLabel": "Reference"
+  },
+  {
+    "category": "earn",
+    "slug": "immunefi",
+    "title": "Immunefi",
+    "url": "https://immunefi.com/bug-bounty/",
+    "description": "Security bounty programs that reward researchers for finding vulnerabilities in Web3 protocols.",
+    "level": "Advanced",
+    "note": "Choose a program, read its scope and submission rules, and report findings through its disclosure process.",
+    "reviewLabel": "Reference"
+  },
+  {
+    "category": "earn",
+    "slug": "giveth",
+    "title": "Giveth",
+    "url": "https://www.giveth.io/",
+    "description": "Fundraising for public goods and community projects through donations and matching rounds.",
+    "level": "All levels",
+    "note": "Create a project profile, share progress with supporters, and explore matching-round eligibility.",
     "reviewLabel": "Reference"
   }
 ]

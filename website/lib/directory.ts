@@ -8,6 +8,7 @@ export const categories = [
   { id: 'websites', title: 'Developer resources', icon: '◎', description: 'Ethereum tools, documentation, and references for building applications.' },
   { id: 'books', title: 'Books & documentaries', icon: '▤', description: 'Explore Ethereum’s technology, people, and history through books and films.' },
   { id: 'podcasts', title: 'Podcasts', icon: '◉', description: 'Conversations with Web3 builders and researchers.' },
+  { id: 'earn', title: 'Earn', icon: '↗', description: 'Jobs, hackathons, security bounties, and funding for Web3 builders.' },
   { id: 'guides', title: 'Guides', icon: '≡', description: 'Learn Web3 fundamentals and smart contract engineering.' },
 ] as const
 
@@ -28,5 +29,5 @@ export function guidePopularity(slug: string) {
   return guides[`/guides/${slug}`]?.last365.pageviews || 0
 }
 export const getResource = (category: string, slug: string) => allResources.find(resource => resource.category === category && resource.slug === slug)
-export const REVIEWED_DATE = '2026-11-27'
+export const REVIEWED_DATE = '2026-12-02'
 export const SITE_URL = 'https://www.useweb3.xyz'

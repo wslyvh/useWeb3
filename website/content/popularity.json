@@ -209,6 +209,23 @@
         "outboundClicks": 13703
       }
     },
+    "/books/zk-proofs-eli5": {
+      "last90": {
+        "pageviews": 7,
+        "entrances": 7,
+        "outboundClicks": 6
+      },
+      "last365": {
+        "pageviews": 34,
+        "entrances": 32,
+        "outboundClicks": 26
+      },
+      "lifetime": {
+        "pageviews": 114,
+        "entrances": 69,
+        "outboundClicks": 145
+      }
+    },
     "/books/foundry-book": {
       "last90": {
         "pageviews": 1,
@@ -496,6 +513,91 @@
         "pageviews": 0,
         "entrances": 0,
         "outboundClicks": 0
+      }
+    },
+    "/earn/ethglobal": {
+      "last90": {
+        "pageviews": 0,
+        "entrances": 0,
+        "outboundClicks": 0
+      },
+      "last365": {
+        "pageviews": 0,
+        "entrances": 0,
+        "outboundClicks": 0
+      },
+      "lifetime": {
+        "pageviews": 0,
+        "entrances": 0,
+        "outboundClicks": 0
+      }
+    },
+    "/earn/ethstars": {
+      "last90": {
+        "pageviews": 0,
+        "entrances": 0,
+        "outboundClicks": 0
+      },
+      "last365": {
+        "pageviews": 0,
+        "entrances": 0,
+        "outboundClicks": 0
+      },
+      "lifetime": {
+        "pageviews": 0,
+        "entrances": 0,
+        "outboundClicks": 0
+      }
+    },
+    "/earn/crypto-jobs-list": {
+      "last90": {
+        "pageviews": 0,
+        "entrances": 0,
+        "outboundClicks": 0
+      },
+      "last365": {
+        "pageviews": 0,
+        "entrances": 0,
+        "outboundClicks": 0
+      },
+      "lifetime": {
+        "pageviews": 0,
+        "entrances": 0,
+        "outboundClicks": 0
+      }
+    },
+    "/earn/immunefi": {
+      "last90": {
+        "pageviews": 0,
+        "entrances": 0,
+        "outboundClicks": 0
+      },
+      "last365": {
+        "pageviews": 0,
+        "entrances": 0,
+        "outboundClicks": 0
+      },
+      "lifetime": {
+        "pageviews": 0,
+        "entrances": 0,
+        "outboundClicks": 0
+      }
+    },
+    "/earn/giveth": {
+      "last90": {
+        "pageviews": 0,
+        "entrances": 0,
+        "outboundClicks": 0
+      },
+      "last365": {
+        "pageviews": 0,
+        "entrances": 0,
+        "outboundClicks": 0
+      },
+      "lifetime": {
+        "pageviews": 0,
+        "entrances": 0,
+        "outboundClicks": 1
       }
     }
   },

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-27T17:38:59.654Z",
+  "checkedAt": "2026-12-02T14:16:30.024Z",
   "base": "http://127.0.0.1:8787",
   "browserVerification": "Not performed: installed OS Chromium is behind current Linux security release",
   "checks": [
@@ -11,7 +11,7 @@
     {
       "name": "sitemap",
       "status": 200,
-      "urls": 48
+      "urls": 55
     },
     {
       "name": "page",
@@ -66,6 +66,11 @@
     {
       "name": "page",
       "path": "/podcasts",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/earn",
       "status": 200
     },
     {
@@ -126,6 +131,11 @@
     {
       "name": "page",
       "path": "/books/mastering-ethereum",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/books/zk-proofs-eli5",
       "status": 200
     },
     {
@@ -215,6 +225,31 @@
     },
     {
       "name": "page",
+      "path": "/earn/ethglobal",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/earn/ethstars",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/earn/crypto-jobs-list",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/earn/immunefi",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/earn/giveth",
+      "status": 200
+    },
+    {
+      "name": "page",
       "path": "/guides/crypto-glossary",
       "status": 200
     },
@@ -255,7 +290,7 @@
     },
     {
       "name": "internal-links-and-directory",
-      "uniqueInternalLinks": 48,
+      "uniqueInternalLinks": 55,
       "requestedAdditions": 5
     },
     {
@@ -291,11 +326,6 @@
     {
       "name": "missing-page",
       "path": "/videos",
-      "status": 404
-    },
-    {
-      "name": "missing-page",
-      "path": "/earn",
       "status": 404
     },
     {

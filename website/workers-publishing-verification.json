@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-27T18:16:22.909Z",
+  "checkedAt": "2026-12-02T14:08:34.768Z",
   "mode": "Isolated Miniflare Workers runtime with synthetic Outrank responses; no production cache or external API requests",
   "liveOutrankVerified": false,
   "checks": [

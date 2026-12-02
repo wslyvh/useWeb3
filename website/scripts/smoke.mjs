@@ -21,10 +21,10 @@ const xml = await sitemap.text()
 assert.equal(sitemap.status, 200)
 assert.match(sitemap.headers.get('content-type'), /xml/)
 assert.match(xml, /<urlset/)
-assert.doesNotMatch(xml, /\/gas<|\/jobs<|node-guardians|learnweb3|<html|\/(tutorials|videos|earn|grants|movies)(\/|<)/)
+assert.doesNotMatch(xml, /\/gas<|\/jobs<|node-guardians|learnweb3|<html|\/(tutorials|videos|grants|movies)(\/|<)/)
 const urls = [...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map(match => match[1])
 assert.equal(urls.length, new Set(urls).size)
-for (const path of ['/courses', '/code-challenges', '/starter-kits', '/websites', '/podcasts', '/books', '/guides', '/blog', '/websites/eth-sh', '/websites/ethskills', '/books/ethereum-the-infinite-garden']) assert.ok(urls.includes(canonical + path), `Sitemap missing: ${path}`)
+for (const path of ['/courses', '/code-challenges', '/starter-kits', '/websites', '/podcasts', '/books', '/guides', '/blog', '/websites/eth-sh', '/websites/ethskills', '/books/ethereum-the-infinite-garden', '/books/zk-proofs-eli5', '/earn', '/earn/ethglobal', '/earn/ethstars', '/earn/crypto-jobs-list', '/earn/immunefi', '/earn/giveth']) assert.ok(urls.includes(canonical + path), `Sitemap missing: ${path}`)
 record('sitemap', { status: sitemap.status, urls: urls.length })
 
 const assets = new Set()
@@ -66,7 +66,7 @@ for (const url of ['https://ethcommunity.store/', 'https://ethstars.xyz/', 'http
 assert.match(home, /href="https:\/\/x.com\/wslyvh">By Wesley/)
 record('internal-links-and-directory', { uniqueInternalLinks: internalLinks.size, requestedAdditions: 5 })
 
-for (const path of ['/does-not-exist', '/courses/not-a-resource', '/blog/not-a-published-article', '/code-challenges/node-guardians', '/jobs', '/tutorials', '/videos', '/earn', '/grants', '/earn/dacade']) {
+for (const path of ['/does-not-exist', '/courses/not-a-resource', '/blog/not-a-published-article', '/code-challenges/node-guardians', '/jobs', '/tutorials', '/videos', '/grants', '/earn/dacade']) {
   const response = await fetch(`${base}${path}`)
   assert.equal(response.status, 404, `Missing route: ${path}`)
   record('missing-page', { path, status: response.status })

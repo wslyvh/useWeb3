@@ -18,7 +18,7 @@ test('the curated collection has unique original paths and excludes confirmed cl
     assert.ok(!['node-guardians', 'learnweb3', 'dappworld', 'chainlink'].includes(item.slug))
   }
   for (const old of ['/code-challenges/cryptozombies', '/books/mastering-ethereum', '/books/ethereum-the-infinite-garden', '/starter-kits/scaffold-eth']) assert.ok(paths.includes(old))
-  for (const removed of ['tutorials', 'videos', 'earn', 'grants', 'movies']) assert.ok(!resources.some(item => item.category === removed))
+  for (const removed of ['tutorials', 'videos', 'grants', 'movies']) assert.ok(!resources.some(item => item.category === removed))
 })
 
 test('guide and blog links point to restored pages, not removed tag or jobs routes', () => {

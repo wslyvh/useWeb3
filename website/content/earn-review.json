@@ -1,0 +1,49 @@
+{
+  "checkedAt": "2026-12-02",
+  "scope": "Owner-approved Earn shortlist and restored ZK book",
+  "results": [
+    {
+      "url": "https://ethglobal.com/events",
+      "status": 200,
+      "method": "Firecrawl live page content",
+      "observed": "Upcoming hackathons and event applications; prize tracks and deadlines remain on the event site."
+    },
+    {
+      "url": "https://ethstars.xyz/",
+      "status": 200,
+      "method": "Firecrawl live page content",
+      "observed": "Opportunity board with recent job listings and jobs, grants, hackathons, and bounties filters."
+    },
+    {
+      "url": "https://cryptojobslist.com/",
+      "status": 200,
+      "method": "Firecrawl live page content",
+      "observed": "Current job board; scrape returned listings and a December 2 update. Direct requests can encounter a bot challenge."
+    },
+    {
+      "url": "https://immunefi.com/bug-bounty/",
+      "status": 200,
+      "method": "Firecrawl live page content",
+      "observed": "151 bounty programs listed; metrics updated December 1, 2026. Individual program scope and rules remain on the source."
+    },
+    {
+      "url": "https://www.giveth.io/",
+      "status": 200,
+      "method": "Firecrawl live page content",
+      "observed": "Project creation and donation fundraising available; matching-round information present. Project funding, not paid employment."
+    },
+    {
+      "url": "https://eli5.zksync.io/",
+      "status": 200,
+      "method": "Firecrawl live page content",
+      "observed": "Illustrated ZK proof book and puzzles available; no claim of recent maintenance."
+    }
+  ],
+  "excluded": [
+    {
+      "url": "https://gitcoin.co/",
+      "reason": "Funding directory and reference library; omitted from the initial five earning/funding platforms."
+    }
+  ],
+  "limits": "Page content and availability checks, not logged-in application or payout tests. Individual jobs and programs are not mirrored or guaranteed available."
+}
