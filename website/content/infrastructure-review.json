@@ -1,0 +1,55 @@
+{
+  "checkedAt": "2026-12-09",
+  "scope": "Primary sources for the app-infrastructure expansion",
+  "sources": [
+    {
+      "url": "https://supabase.com/docs",
+      "finalUrl": "https://supabase.com/docs",
+      "status": 200,
+      "source": "Official documentation; page content reviewed"
+    },
+    {
+      "url": "https://developers.cloudflare.com/workers/",
+      "finalUrl": "https://developers.cloudflare.com/workers/",
+      "status": 200,
+      "source": "Official documentation; page content reviewed"
+    },
+    {
+      "url": "https://docs.sentry.io/platforms/javascript/",
+      "finalUrl": "https://docs.sentry.io/platforms/javascript/",
+      "status": 200,
+      "source": "Official documentation; page content reviewed"
+    },
+    {
+      "url": "https://eips.ethereum.org/EIPS/eip-4361",
+      "finalUrl": "https://eips.ethereum.org/EIPS/eip-4361",
+      "status": 200,
+      "source": "Official documentation; page content reviewed"
+    },
+    {
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html",
+      "finalUrl": "https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html",
+      "status": 200,
+      "source": "Official documentation; page content reviewed"
+    },
+    {
+      "url": "https://ethereum.org/en/developers/docs/storage/",
+      "finalUrl": "https://ethereum.org/developers/docs/storage/",
+      "status": 200,
+      "source": "Official documentation; page content reviewed"
+    },
+    {
+      "url": "https://supabase.com/docs/guides/database/postgres/row-level-security",
+      "finalUrl": "https://supabase.com/docs/guides/database/postgres/row-level-security",
+      "status": 200,
+      "source": "Official documentation; page content reviewed"
+    },
+    {
+      "url": "https://docs.sentry.io/platforms/javascript/sourcemaps/",
+      "finalUrl": "https://docs.sentry.io/platforms/javascript/sourcemaps/",
+      "status": 200,
+      "source": "Official documentation; page content reviewed"
+    }
+  ],
+  "limits": "Editorial and source checks, not hands-on product benchmarks or tested implementation tutorials."
+}

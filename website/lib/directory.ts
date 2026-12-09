@@ -5,7 +5,7 @@ export const categories = [
   { id: 'courses', title: 'Courses', icon: '⌘', description: 'Learn Ethereum, Solidity, and cryptography through structured courses.' },
   { id: 'code-challenges', title: 'Code challenges', icon: '{ }', description: 'Build dapps, solve contract puzzles, and practice security skills.' },
   { id: 'starter-kits', title: 'Starter kits', icon: '▧', description: 'Start an Ethereum project with a working development stack.' },
-  { id: 'websites', title: 'Developer resources', icon: '◎', description: 'Ethereum tools, documentation, and references for building applications.' },
+  { id: 'websites', title: 'Developer resources', icon: '◎', description: 'APIs, backends, hosting, monitoring, and references for web and Web3 applications.' },
   { id: 'books', title: 'Books & documentaries', icon: '▤', description: 'Explore Ethereum’s technology, people, and history through books and films.' },
   { id: 'podcasts', title: 'Podcasts', icon: '◉', description: 'Conversations with Web3 builders and researchers.' },
   { id: 'earn', title: 'Earn', icon: '↗', description: 'Jobs, hackathons, security bounties, and funding for Web3 builders.' },
@@ -29,5 +29,5 @@ export function guidePopularity(slug: string) {
   return guides[`/guides/${slug}`]?.last365.pageviews || 0
 }
 export const getResource = (category: string, slug: string) => allResources.find(resource => resource.category === category && resource.slug === slug)
-export const REVIEWED_DATE = '2026-12-02'
+export const REVIEWED_DATE = '2026-12-09'
 export const SITE_URL = 'https://www.useweb3.xyz'

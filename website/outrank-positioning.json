@@ -1,0 +1,31 @@
+{
+  "verifiedAt": "2026-12-09T10:39:01.137565+00:00",
+  "productId": "eb5edb7d-21b2-4646-8455-6e74d2e9075f",
+  "profile": {
+    "name": "useWeb3 - Developer tools and practical guides",
+    "description": "useWeb3 is a developer resource directory and practical engineering publication about building web and Web3 applications. It helps software developers and small product teams choose and connect APIs, backend services, databases, authentication, hosting, testing, monitoring, and security tools.\n\nCoverage includes deciding what belongs onchain versus in an application database; connecting wallet authentication with user accounts and sessions; deploying and monitoring frontends; Ethereum and Solidity development; code challenges and starter kits; and ecosystem careers and funding.\n\nThe site publishes practical architecture and tool-selection guides supported by official documentation, alongside curated resources. Readers evaluate developer SaaS and infrastructure for application projects. Directory resources are selected independently, and sponsored articles are disclosed."
+  },
+  "targetAudiences": [
+    "Software developers and small product teams choosing APIs, databases, authentication, cloud hosting, monitoring, testing, and security tools for web applications.",
+    "Web3 and Ethereum builders connecting smart contracts and wallets to production frontends, backends, user accounts, and application infrastructure.",
+    "Developers learning Ethereum and Solidity through structured resources, code challenges, starter kits, and practical engineering guides."
+  ],
+  "articleInstructions": {
+    "global_article_prompt": "Write clear, practical architecture, tool-selection, and engineering articles for software developers and small product teams building web and Web3 applications. Cover APIs, backend services, databases, authentication and sessions, cloud hosting, deployment, monitoring, testing, and application security, alongside Ethereum, Solidity, wallets, and smart contracts. Include Ethereum or wallet-specific details when relevant; general application infrastructure is also in scope. Use concrete examples and current primary documentation. Do not invent hands-on experience, benchmarks, statistics, product capabilities, or testimonials. Keep explanations direct; avoid filler, defensive disclaimers, and generic motivational conclusions. Use maintained resources. Do not give token investment recommendations, price predictions, guaranteed returns, or airdrop promotions. Explain a partner where its product is relevant to the developer topic. Directory listings are independent; sponsored placements are disclosed by the website.",
+    "global_keyword_prompt": "Focus on practical application engineering and developer tools: API and backend selection, databases and application data, authentication and sessions, wallet sign-in, cloud and serverless hosting, frontend deployment, observability and error monitoring, testing, application security, Ethereum development, Solidity, smart contracts, and zero-knowledge development. Include useful SaaS and infrastructure decisions for software developers and small product teams. Exclude token trading, investment speculation, price predictions, guaranteed returns, airdrop promotions, and unrelated consumer topics."
+  },
+  "sellerSettings": {
+    "isActive": true,
+    "approvalMode": false,
+    "dailyArticleLimit": 1,
+    "publishingDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "eligibilityStatus": "eligible"
+  },
+  "verification": "All changed fields matched a fresh API readback. The matching score and category refresh are not exposed by the API."
+}

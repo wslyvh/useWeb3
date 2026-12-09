@@ -1,8 +1,8 @@
 {
-  "deployedAt": "2026-12-02T14:17:35.809996Z",
-  "checkedAt": "2026-12-02T14:18:25.483Z",
+  "deployedAt": "2026-12-09T10:36:21.039601Z",
+  "checkedAt": "2026-12-09T10:36:58.364Z",
   "worker": "useweb3-restored",
-  "version": "e55e8639-e60c-4273-8403-b9814a373fca",
+  "version": "d35faf9b-78ea-4b6e-8d02-709111e3f2d2",
   "domains": [
     {
       "hostname": "useweb3.xyz",
@@ -29,7 +29,7 @@
   "rollbackSnapshot": "/tmp/useweb3-deployment-backup",
   "outrankProductId": "eb5edb7d-21b2-4646-8455-6e74d2e9075f",
   "marketplaceIntegrationId": "abc1465d-91da-4587-919c-c19f4dd35cd4",
-  "previousVersion": "f89e6c81-45b7-49de-9a47-b6fa2358cb5a",
+  "previousVersion": "e55e8639-e60c-4273-8403-b9814a373fca",
   "analytics": {
     "provider": "Umami",
     "scriptUrl": "https://stats.westech.studio/script.js",
@@ -52,6 +52,20 @@
       "Giveth"
     ],
     "restoredBook": "https://www.useweb3.xyz/books/zk-proofs-eli5",
-    "sitemapHtmlPages": 55
+    "sitemapHtmlPages": 61
+  },
+  "positioningUpdate": {
+    "date": "2026-12-09",
+    "focus": "Developer tools and application infrastructure for web and Web3 builders",
+    "newResources": [
+      "Supabase",
+      "Cloudflare Workers",
+      "Sentry"
+    ],
+    "newArticles": [
+      "choosing-a-database-for-a-web3-app",
+      "wallet-login-and-user-accounts",
+      "deploying-and-monitoring-a-web3-frontend"
+    ]
   }
 }

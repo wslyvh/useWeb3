@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-02T14:18:25.483Z",
+  "checkedAt": "2026-12-09T10:36:58.364Z",
   "base": "https://www.useweb3.xyz",
   "browserVerification": "Not performed: installed OS Chromium is behind current Linux security release",
   "checks": [
@@ -11,7 +11,7 @@
     {
       "name": "sitemap",
       "status": 200,
-      "urls": 55
+      "urls": 61
     },
     {
       "name": "page",
@@ -250,6 +250,21 @@
     },
     {
       "name": "page",
+      "path": "/websites/supabase",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/websites/cloudflare-workers",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/websites/sentry",
+      "status": 200
+    },
+    {
+      "name": "page",
       "path": "/guides/crypto-glossary",
       "status": 200
     },
@@ -275,6 +290,21 @@
     },
     {
       "name": "page",
+      "path": "/blog/choosing-a-database-for-a-web3-app",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/blog/deploying-and-monitoring-a-web3-frontend",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/blog/wallet-login-and-user-accounts",
+      "status": 200
+    },
+    {
+      "name": "page",
       "path": "/blog/wallet-checklist-for-learning",
       "status": 200
     },
@@ -290,7 +320,7 @@
     },
     {
       "name": "internal-links-and-directory",
-      "uniqueInternalLinks": 55,
+      "uniqueInternalLinks": 61,
       "requestedAdditions": 5
     },
     {

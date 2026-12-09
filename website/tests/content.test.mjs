@@ -33,7 +33,7 @@ test('guide and blog links point to restored pages, not removed tag or jobs rout
     }
   }
   assert.equal(documents.filter(d => d.section === 'guides').length, 5)
-  assert.equal(documents.filter(d => d.section === 'blog').length, 3)
+  assert.equal(documents.filter(d => d.section === 'blog').length, 6)
   for (const doc of documents) {
     assert.ok(Number.isFinite(Date.parse(doc.data.published)), doc.file)
     assert.ok(Number.isFinite(Date.parse(doc.data.updated)), doc.file)

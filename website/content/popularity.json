@@ -599,6 +599,57 @@
         "entrances": 0,
         "outboundClicks": 1
       }
+    },
+    "/websites/supabase": {
+      "last90": {
+        "pageviews": 0,
+        "entrances": 0,
+        "outboundClicks": 0
+      },
+      "last365": {
+        "pageviews": 0,
+        "entrances": 0,
+        "outboundClicks": 0
+      },
+      "lifetime": {
+        "pageviews": 0,
+        "entrances": 0,
+        "outboundClicks": 0
+      }
+    },
+    "/websites/cloudflare-workers": {
+      "last90": {
+        "pageviews": 0,
+        "entrances": 0,
+        "outboundClicks": 0
+      },
+      "last365": {
+        "pageviews": 0,
+        "entrances": 0,
+        "outboundClicks": 0
+      },
+      "lifetime": {
+        "pageviews": 0,
+        "entrances": 0,
+        "outboundClicks": 0
+      }
+    },
+    "/websites/sentry": {
+      "last90": {
+        "pageviews": 0,
+        "entrances": 0,
+        "outboundClicks": 0
+      },
+      "last365": {
+        "pageviews": 0,
+        "entrances": 0,
+        "outboundClicks": 0
+      },
+      "lifetime": {
+        "pageviews": 0,
+        "entrances": 0,
+        "outboundClicks": 0
+      }
     }
   },
   "guides": {

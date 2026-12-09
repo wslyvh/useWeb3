@@ -338,5 +338,35 @@
     "level": "All levels",
     "note": "Create a project profile, share progress with supporters, and explore matching-round eligibility.",
     "reviewLabel": "Reference"
+  },
+  {
+    "category": "websites",
+    "slug": "supabase",
+    "title": "Supabase",
+    "url": "https://supabase.com/docs",
+    "description": "A Postgres-based backend platform with authentication, storage, and APIs for application data.",
+    "level": "Intermediate",
+    "note": "Map your application’s offchain data, then read the database and row-level security guides before connecting a client.",
+    "reviewLabel": "Reference"
+  },
+  {
+    "category": "websites",
+    "slug": "cloudflare-workers",
+    "title": "Cloudflare Workers",
+    "url": "https://developers.cloudflare.com/workers/",
+    "description": "A platform for deploying web applications, static assets, APIs, and server-side code on Cloudflare’s network.",
+    "level": "Intermediate",
+    "note": "Choose the guide for your framework, check runtime compatibility, and deploy a preview with separate test configuration.",
+    "reviewLabel": "Reference"
+  },
+  {
+    "category": "websites",
+    "slug": "sentry",
+    "title": "Sentry",
+    "url": "https://docs.sentry.io/platforms/javascript/",
+    "description": "Error monitoring for JavaScript applications, with framework-specific setup and debugging guidance.",
+    "level": "Intermediate",
+    "note": "Use your framework’s setup guide, connect errors to releases, and review which user data your application sends.",
+    "reviewLabel": "Reference"
   }
 ]
