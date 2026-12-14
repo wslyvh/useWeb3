@@ -368,5 +368,15 @@
     "level": "Intermediate",
     "note": "Use your framework’s setup guide, connect errors to releases, and review which user data your application sends.",
     "reviewLabel": "Reference"
+  },
+  {
+    "category": "books",
+    "slug": "ethereum-origin-cryptobanking",
+    "title": "Ethereum Origin — Cryptobanking",
+    "url": "https://cryptobanking.pro/ethereum-origin.html",
+    "description": "A beginner-friendly animated explainer in plain language tracing Ethereum's origin, with 91 text sections and 41 narration sections.",
+    "level": "Beginner",
+    "note": "Independent Cryptobanking explainer; not affiliated with Ethereum or useWeb3.",
+    "reviewLabel": "Reference"
   }
 ]
