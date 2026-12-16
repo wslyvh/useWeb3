@@ -1,0 +1,22 @@
+{
+  "checkedAt": "2026-12-16T10:07:19.664Z",
+  "base": "https://www.useweb3.xyz",
+  "browser": "159.0.8154.58",
+  "executablePath": "/snap/bin/chromium",
+  "checks": [
+    "20 controls render and hydrate",
+    "Progress survives reload",
+    "Markdown export preserves 2 checked and 18 unchecked items",
+    "Reset persists",
+    "Unknown and duplicate saved IDs are ignored",
+    "390px checklist and homepage have no horizontal overflow",
+    "Homepage checklist CTA is visible",
+    "Both legacy redirects land on relevant pages",
+    "No browser page errors"
+  ],
+  "screenshots": [
+    "/tmp/useweb3-growth-20261216/checklist-desktop.png",
+    "/tmp/useweb3-growth-20261216/checklist-mobile.png"
+  ],
+  "analyticsRequestsBlocked": true
+}

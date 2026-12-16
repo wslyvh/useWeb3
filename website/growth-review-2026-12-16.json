@@ -1,0 +1,118 @@
+{
+  "checkedAt": "2026-12-16",
+  "outRank": {
+    "eligible": true,
+    "domainRating": 36,
+    "monthlyOrganicClicks90DayAverage": 81,
+    "historyMonths": 16,
+    "placements": 0,
+    "allSixChecksPass": true
+  },
+  "gsc": {
+    "period": {
+      "start": "2026-11-16",
+      "end": "2026-12-13"
+    },
+    "organicClicks": 18,
+    "impressions": 2410,
+    "newGuides": [
+      {
+        "path": "/blog/choosing-a-database-for-a-web3-app",
+        "impressions": 11,
+        "clicks": 0,
+        "indexInspection": "Submitted and indexed"
+      },
+      {
+        "path": "/blog/deploying-and-monitoring-a-web3-frontend",
+        "impressions": 2,
+        "clicks": 0,
+        "indexInspection": "Submitted and indexed"
+      },
+      {
+        "path": "/blog/wallet-login-and-user-accounts",
+        "impressions": 23,
+        "clicks": 0
+      }
+    ],
+    "notes": "Daily rows provide the full period totals. Page/query slices are capped and queries omit anonymized data; these slices are not the full traffic total."
+  },
+  "backlinkReview": {
+    "source": "DataForSEO Backlinks index, inspected 2026-12-16",
+    "notes": "Historical indexed links are leads, not proof every source still links. DataForSEO rank is not Ahrefs DR. Current HTTP checks confirmed the two category sources below returned 404 before this release.",
+    "redirects": [
+      {
+        "from": "/jobs",
+        "to": "/earn",
+        "indexedReferringDomains": 25
+      },
+      {
+        "from": "/tutorials",
+        "to": "/guides",
+        "indexedReferringDomains": 24
+      }
+    ]
+  },
+  "keywordResearch": {
+    "source": "DataForSEO Labs, US/English request",
+    "seeds": [
+      {
+        "keyword": "blockchain api",
+        "estimatedMonthlySearches": 110,
+        "difficulty": 63,
+        "detectedLanguage": "en"
+      },
+      {
+        "keyword": "dapp architecture",
+        "estimatedMonthlySearches": 10,
+        "difficulty": 18,
+        "detectedLanguage": "en"
+      },
+      {
+        "keyword": "rpc vs api",
+        "estimatedMonthlySearches": 70,
+        "difficulty": 4,
+        "detectedLanguage": "ja"
+      },
+      {
+        "keyword": "web3 authentication",
+        "estimatedMonthlySearches": 30,
+        "difficulty": null,
+        "detectedLanguage": "en"
+      },
+      {
+        "keyword": "web3 backend",
+        "estimatedMonthlySearches": 10,
+        "difficulty": 23,
+        "detectedLanguage": "da"
+      },
+      {
+        "keyword": "web3 developer tools",
+        "estimatedMonthlySearches": 10,
+        "difficulty": 18,
+        "detectedLanguage": "en"
+      }
+    ],
+    "notes": "Provider estimates are not traffic forecasts. Some seed queries were omitted and two had unexpected language classifications. The RPC/API query informed an original explanatory guide; checklist demand was not inferred from missing keyword data."
+  },
+  "work": {
+    "newGuide": "/guides/web3-app-launch-checklist",
+    "newArticle": "/blog/rpc-vs-api-blockchain-data",
+    "outreach": "Two targeted drafts using published organizational channels, pending review",
+    "subscriptionPurchased": false,
+    "backlinksPurchased": false
+  },
+  "outreachSources": [
+    {
+      "organization": "ETHGlobal",
+      "email": "hello@ethglobal.com",
+      "source": "https://ethglobal.com/events/ethonline2026/info/resources",
+      "reason": "The resource list already includes UseWeb3 and explicitly welcomes additions."
+    },
+    {
+      "organization": "Cooperpress",
+      "email": "editor@cooperpress.com",
+      "source": "https://cooperpress.com/contact/",
+      "reason": "Published Editorial inbox for JavaScript Weekly / Frontend Focus resource consideration."
+    }
+  ]
+}

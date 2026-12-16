@@ -12,6 +12,8 @@ const config = {
       { source: '/:path*', has: [{ type: 'host', value: 'useweb3.xyz' }], destination: 'https://www.useweb3.xyz/:path*', permanent: true },
       { source: '/movies', destination: '/books', permanent: true },
       { source: '/movies/:slug', destination: '/books/:slug', permanent: true },
+      { source: '/jobs', destination: '/earn', permanent: true },
+      { source: '/tutorials', destination: '/guides', permanent: true },
       { source: '/opengraph-image', destination: '/brand/useweb3-social.png', permanent: true },
       { source: '/gas', destination: 'https://www.ethgastracker.com/', permanent: true },
       ...['arbitrum', 'base', 'optimism'].map(network => ({ source: `/gas/${network}`, destination: `https://www.ethgastracker.com/network/${network}`, permanent: true })),

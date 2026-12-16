@@ -2,6 +2,7 @@ import Link from 'next/link'
 import { type Post, displayDate } from '@/lib/content'
 import { jsonLd, breadcrumbData } from '@/lib/seo'
 import { SITE_URL } from '@/lib/directory'
+import { LaunchChecklist } from './launch-checklist'
 
 export function PostView({ post, section }: { post: Post, section: 'guides' | 'blog' }) {
   const url = `${SITE_URL}/${section}/${post.slug}`
@@ -15,6 +16,7 @@ export function PostView({ post, section }: { post: Post, section: 'guides' | 'b
       <div className="byline"><span>{post.author}</span><span>Published {displayDate(post.published)}</span>{post.updated !== post.published && <span>Updated {displayDate(post.updated)}</span>}</div>
       {post.sponsored && <p className="notice">Sponsored article. This post contains a paid brand placement.</p>}
       {post.image && <img className="article-image" src={post.image} alt="" width="1200" height="630" />}
+      {section === 'guides' && post.slug === 'web3-app-launch-checklist' && <LaunchChecklist />}
       <div className="prose" dangerouslySetInnerHTML={{ __html: post.content }} />
       <aside className="article-next"><h2>Put it into practice</h2><p>Choose a small project, keep the official docs nearby, and build something you can explain.</p><Link href="/code-challenges">Explore code challenges</Link><Link href="/guides">Browse the guides</Link></aside>
     </article>

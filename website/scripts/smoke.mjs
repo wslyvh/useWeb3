@@ -24,7 +24,7 @@ assert.match(xml, /<urlset/)
 assert.doesNotMatch(xml, /\/gas<|\/jobs<|node-guardians|learnweb3|<html|\/(tutorials|videos|grants|movies)(\/|<)/)
 const urls = [...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map(match => match[1])
 assert.equal(urls.length, new Set(urls).size)
-for (const path of ['/courses', '/code-challenges', '/starter-kits', '/websites', '/podcasts', '/books', '/guides', '/blog', '/websites/eth-sh', '/websites/ethskills', '/books/ethereum-the-infinite-garden', '/books/zk-proofs-eli5', '/earn', '/earn/ethglobal', '/earn/ethstars', '/earn/crypto-jobs-list', '/earn/immunefi', '/earn/giveth', '/websites/supabase', '/websites/cloudflare-workers', '/websites/sentry', '/blog/choosing-a-database-for-a-web3-app', '/blog/wallet-login-and-user-accounts', '/blog/deploying-and-monitoring-a-web3-frontend']) assert.ok(urls.includes(canonical + path), `Sitemap missing: ${path}`)
+for (const path of ['/courses', '/code-challenges', '/starter-kits', '/websites', '/podcasts', '/books', '/guides', '/blog', '/websites/eth-sh', '/websites/ethskills', '/books/ethereum-the-infinite-garden', '/books/zk-proofs-eli5', '/earn', '/earn/ethglobal', '/earn/ethstars', '/earn/crypto-jobs-list', '/earn/immunefi', '/earn/giveth', '/websites/supabase', '/websites/cloudflare-workers', '/websites/sentry', '/blog/choosing-a-database-for-a-web3-app', '/blog/wallet-login-and-user-accounts', '/blog/deploying-and-monitoring-a-web3-frontend', '/guides/web3-app-launch-checklist', '/blog/rpc-vs-api-blockchain-data']) assert.ok(urls.includes(canonical + path), `Sitemap missing: ${path}`)
 record('sitemap', { status: sitemap.status, urls: urls.length })
 
 const assets = new Set()
@@ -66,12 +66,12 @@ for (const url of ['https://ethcommunity.store/', 'https://ethstars.xyz/', 'http
 assert.match(home, /href="https:\/\/x.com\/wslyvh">By Wesley/)
 record('internal-links-and-directory', { uniqueInternalLinks: internalLinks.size, requestedAdditions: 5 })
 
-for (const path of ['/does-not-exist', '/courses/not-a-resource', '/blog/not-a-published-article', '/code-challenges/node-guardians', '/jobs', '/tutorials', '/videos', '/grants', '/earn/dacade']) {
+for (const path of ['/does-not-exist', '/courses/not-a-resource', '/blog/not-a-published-article', '/code-challenges/node-guardians', '/videos', '/grants', '/earn/dacade']) {
   const response = await fetch(`${base}${path}`)
   assert.equal(response.status, 404, `Missing route: ${path}`)
   record('missing-page', { path, status: response.status })
 }
-for (const [path, destination] of [['/movies', '/books'], ['/movies/ethereum-the-infinite-garden', '/books/ethereum-the-infinite-garden'], ['/movies/banking-on-bitcoin', '/books/banking-on-bitcoin'], ['/movies/trust-machine-the-story-of-blockchain', '/books/trust-machine-the-story-of-blockchain']]) {
+for (const [path, destination] of [['/jobs', '/earn'], ['/tutorials', '/guides'], ['/movies', '/books'], ['/movies/ethereum-the-infinite-garden', '/books/ethereum-the-infinite-garden'], ['/movies/banking-on-bitcoin', '/books/banking-on-bitcoin'], ['/movies/trust-machine-the-story-of-blockchain', '/books/trust-machine-the-story-of-blockchain']]) {
   const response = await fetch(`${base}${path}`, { redirect: 'manual' })
   assert.equal(response.status, 308, path)
   assert.equal(new URL(response.headers.get('location'), base).pathname, destination)
@@ -124,6 +124,6 @@ assert.match(logoSvg, /#C1E5FB/)
 assert.match(logoSvg, /#3C4A59/)
 record('assets', { staticAssets: assets.size, imageStatus: image.status, iconStatus: icon.status, originalLogoStatus: logo.status })
 
-const result = { checkedAt: new Date().toISOString(), base, browserVerification: 'Not performed: installed OS Chromium is behind current Linux security release', checks }
+const result = { checkedAt: new Date().toISOString(), base, browserVerification: 'Separate browser verification is recorded in browser-verification.json; this script checks HTTP responses.', checks }
 await writeFile(new URL(`../${process.env.SMOKE_REPORT || 'verification.json'}`, import.meta.url), JSON.stringify(result, null, 2) + '\n')
 console.log(JSON.stringify({ ok: true, htmlPages: urls.length, staticAssets: assets.size, checks: checks.length, browserVerified: false }))

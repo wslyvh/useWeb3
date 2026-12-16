@@ -29,5 +29,5 @@ export function guidePopularity(slug: string) {
   return guides[`/guides/${slug}`]?.last365.pageviews || 0
 }
 export const getResource = (category: string, slug: string) => allResources.find(resource => resource.category === category && resource.slug === slug)
-export const REVIEWED_DATE = '2026-12-09'
+export const REVIEWED_DATE = '2026-12-16'
 export const SITE_URL = 'https://www.useweb3.xyz'

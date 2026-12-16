@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-09T10:34:39.031Z",
+  "checkedAt": "2026-12-16T10:03:15.127Z",
   "base": "http://127.0.0.1:8787",
-  "browserVerification": "Not performed: installed OS Chromium is behind current Linux security release",
+  "browserVerification": "Separate browser verification is recorded in browser-verification.json; this script checks HTTP responses.",
   "checks": [
     {
       "name": "robots",
@@ -11,7 +11,7 @@
     {
       "name": "sitemap",
       "status": 200,
-      "urls": 61
+      "urls": 63
     },
     {
       "name": "page",
@@ -265,6 +265,11 @@
     },
     {
       "name": "page",
+      "path": "/guides/web3-app-launch-checklist",
+      "status": 200
+    },
+    {
+      "name": "page",
       "path": "/guides/crypto-glossary",
       "status": 200
     },
@@ -286,6 +291,11 @@
     {
       "name": "page",
       "path": "/guides/best-resources-to-learn-solidity",
+      "status": 200
+    },
+    {
+      "name": "page",
+      "path": "/blog/rpc-vs-api-blockchain-data",
       "status": 200
     },
     {
@@ -320,7 +330,7 @@
     },
     {
       "name": "internal-links-and-directory",
-      "uniqueInternalLinks": 61,
+      "uniqueInternalLinks": 63,
       "requestedAdditions": 5
     },
     {
@@ -345,16 +355,6 @@
     },
     {
       "name": "missing-page",
-      "path": "/jobs",
-      "status": 404
-    },
-    {
-      "name": "missing-page",
-      "path": "/tutorials",
-      "status": 404
-    },
-    {
-      "name": "missing-page",
       "path": "/videos",
       "status": 404
     },
@@ -367,6 +367,18 @@
       "name": "missing-page",
       "path": "/earn/dacade",
       "status": 404
+    },
+    {
+      "name": "documentary-redirect",
+      "path": "/jobs",
+      "destination": "/earn",
+      "status": 308
+    },
+    {
+      "name": "documentary-redirect",
+      "path": "/tutorials",
+      "destination": "/guides",
+      "status": 308
     },
     {
       "name": "documentary-redirect",
@@ -427,7 +439,7 @@
     },
     {
       "name": "assets",
-      "staticAssets": 9,
+      "staticAssets": 10,
       "imageStatus": 200,
       "iconStatus": 200,
       "originalLogoStatus": 200
