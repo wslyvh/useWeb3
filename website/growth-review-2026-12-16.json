@@ -97,22 +97,8 @@
   "work": {
     "newGuide": "/guides/web3-app-launch-checklist",
     "newArticle": "/blog/rpc-vs-api-blockchain-data",
-    "outreach": "Two targeted drafts using published organizational channels, pending review",
+    "outreach": "Cancelled by owner. No outreach messages were sent by the assistant; neither prepared draft remained in Gmail Drafts when checked.",
     "subscriptionPurchased": false,
     "backlinksPurchased": false
-  },
-  "outreachSources": [
-    {
-      "organization": "ETHGlobal",
-      "email": "hello@ethglobal.com",
-      "source": "https://ethglobal.com/events/ethonline2026/info/resources",
-      "reason": "The resource list already includes UseWeb3 and explicitly welcomes additions."
-    },
-    {
-      "organization": "Cooperpress",
-      "email": "editor@cooperpress.com",
-      "source": "https://cooperpress.com/contact/",
-      "reason": "Published Editorial inbox for JavaScript Weekly / Frontend Focus resource consideration."
-    }
-  ]
+  }
 }
